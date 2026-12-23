@@ -12,14 +12,23 @@ unzip -o ~/Downloads/splitty-modpack.zip -d ~ && ~/splitty-modpack/scripts/setup
 ```
 
 Start **Splitty Modpack** from the app menu. The script creates its own two instances (`SplittyPack-P1` and
-`SplittyPack-P2`), so existing Splitty instances and worlds are left alone. Run it again to update.
+`SplittyPack-P2`), so existing Splitty instances and worlds are left alone.
 
-- `--extras` also installs Cultural Delights, Ube's Delight, More Delight and Storage Delight.
 - `--shaders` also installs Iris. No shader pack is included and shaders start off.
 - `--memory MB` sets the memory per game (default 6144).
 
 Delightful and Hearth and Harvest can only be downloaded from CurseForge. The script uses the copies in any
 Prism instance or `~/Downloads` (including inside a zip). If it can't find them, it shows the links and waits.
+
+### Update
+
+Close Prism and both games, then run this. Worlds, settings and mods you added yourself are kept.
+
+```sh
+curl -fL -o ~/Downloads/splitty-modpack.zip https://github.com/iSaluki/splitty/releases/latest/download/splitty-modpack.zip && unzip -qo ~/Downloads/splitty-modpack.zip -d ~ && ~/splitty-modpack/scripts/setup-fedora.sh --modpack --skip-system
+```
+
+If you installed with `--shaders`, add it here too.
 
 From a clone, run `./gradlew build` (JDK 25) first, then `scripts/setup-fedora.sh --modpack`.
 
@@ -41,8 +50,15 @@ Exact versions are pinned in [`mods.json`](mods.json).
 | Aquaculture 2, Aquaculture Delight | Fish of Thieves and `compat/`. The originals are All Rights Reserved, so they can't be ported. |
 | Fruits Delight | Fruitful Fun, and the berries and grapes in Hearth and Harvest. The original has about 150 classes and needs a library that isn't on Fabric 26.3. |
 
-Also included: Towns and Towers, Roughly Enough Items, AppleSkin, Jade, Mod Menu, Mouse Tweaks, Sodium, Sodium Extra, Lithium,
-FerriteCore, EntityCulling and ImmediatelyFast. Player 2 also gets Controlify.
+Also included:
+
+- **Food:** Cultural Delights, Ube's Delight, More Delight, Storage Delight, My Nether's Delight Refabricated,
+  Chef's Delight
+- **World and events:** Towns and Towers, Dungeons and Taverns, Enhanced Celestials 2
+- **Co-op:** Hardcore Revival
+- **Interface:** Roughly Enough Items, AppleSkin, Jade, Mod Menu, Mouse Tweaks
+- **Performance:** Sodium, Sodium Extra, Lithium, FerriteCore, EntityCulling, ImmediatelyFast
+- **Player 2 only:** Controlify
 
 ## What `compat/` does
 

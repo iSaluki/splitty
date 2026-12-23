@@ -26,6 +26,14 @@
       "sha512": "246e653a84d69f6f2e97485b2bb102f685e4012b0f4fd43138f1a983397d68b2a82e01f9c8fb95108e1c502aa4e96acbf444c78c0509d20cc197d1fab5b21a3c"
     },
     {
+      "project": "balm",
+      "name": "Balm",
+      "group": "core",
+      "file": "balm-fabric-26.3-26.3.0.4.jar",
+      "url": "https://cdn.modrinth.com/data/MBAkmtvl/versions/Y4W5Ikou/balm-fabric-26.3-26.3.0.4.jar",
+      "sha512": "00fa0120319852015172ca378b6d920bd0d80d7f40863acf468dfa8160ac9f1068cf7f4a8c3f56cfcebd70e83bb3e38110fd0168ae8f75f1f0010e4026686e16"
+    },
+    {
       "project": "biomes-o-plenty",
       "name": "Biomes O' Plenty",
       "group": "core",
@@ -40,6 +48,14 @@
       "file": "BrewinAndChewin-Fly-4.5.5-fly+26.3.jar",
       "url": "https://cdn.modrinth.com/data/WMnDGXW8/versions/CUu2Fyye/BrewinAndChewin-Fly-4.5.5-fly%2B26.3.jar",
       "sha512": "e0e01d0474b96f19ecabc81719d53301f0b21baeeb225de79e241e3ba9124cbc509cafdee5211dc0ae203499ef4a7c2bd547e9ab930b9099a04729726e7afbff"
+    },
+    {
+      "project": "chefs-delight",
+      "name": "Chef's Delight - Farmer's Delight Villagers",
+      "group": "core",
+      "file": "chefsdelight-1.0.61-fa-26.3.jar",
+      "url": "https://cdn.modrinth.com/data/pvcsfne4/versions/YE0dXA51/chefsdelight-1.0.61-fa-26.3.jar",
+      "sha512": "ef5d953f82b722db0334932caeda3967cc1c3b8c6cf94512a06f09c94e0e103bad26bbd21aa0575519cae4c8fb89eeb034d3bf12109a1ce308f6ac078bf31c88"
     },
     {
       "project": "choppers-delight",
@@ -72,6 +88,54 @@
       "file": "cristellib-fabric-26.3-3.1.13.jar",
       "url": "https://cdn.modrinth.com/data/cl223EMc/versions/rWxmPrGC/cristellib-fabric-26.3-3.1.13.jar",
       "sha512": "96198dfc067ce7003cad9b211286e58e36efcaa29729af3c09c643d3e8bd8a54e5814eb8d88680a38caf9e6328a541151b6c6b1bd9ac117d9c7278d93d6de88c"
+    },
+    {
+      "project": "cultural-delights",
+      "name": "Cultural Delights",
+      "group": "core",
+      "file": "culturaldelights-26.3-0.19.8.5-refabricated.jar",
+      "url": "https://cdn.modrinth.com/data/YttyNOFA/versions/6FuNH4o1/culturaldelights-26.3-0.19.8.5-refabricated.jar",
+      "sha512": "b1a1d9179baebce0b335120d9263aa232592f71ea1a790c50f995159cb0602a40449022f8d62240fb9ae7befd532325335d745e1b361b8959d4b6d2a480255be"
+    },
+    {
+      "project": "data-anchor",
+      "name": "Data Anchor",
+      "group": "core",
+      "file": "dataanchor-fabric-26.3-6.0.0.2.jar",
+      "url": "https://cdn.modrinth.com/data/z2XEADmE/versions/mlTCCAan/dataanchor-fabric-26.3-6.0.0.2.jar",
+      "sha512": "81c181cd117caf9dca93df9b6dd5c7051abd33a3ddd6da68eb61b11c7cf2f04415e0ae9847c020507ba6fd8fffedc8e86e2bd2bc3b068df9faa7e08f1bfbc652"
+    },
+    {
+      "project": "delight-lib",
+      "name": "Delight Lib",
+      "group": "core",
+      "file": "delightlib-26.09.16-26.3-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/rmDY6fYt/versions/dABf1m0k/delightlib-26.09.16-26.3-fabric.jar",
+      "sha512": "644e9a4a518db04aa448f28d6403bceb8d652fd8f538bb9022676d0367057f90099355281f09dcf8e355fc9db1c924296984e1452256129e23617ae7c6620adc"
+    },
+    {
+      "project": "dungeons-and-taverns",
+      "name": "Dungeons and Taverns",
+      "group": "core",
+      "file": "dungeons-and-taverns-6.2.0.jar",
+      "url": "https://cdn.modrinth.com/data/tpehi7ww/versions/SeFWyzVX/dungeons-and-taverns-6.2.0.jar",
+      "sha512": "50026030aad407fac8cb461d3bc334fd53fc938ead4d80d618fa71c8d020c91c66e77649dea2331e977831d0363e6a39cdb734b8d91060364528baf1ecfc9a0a"
+    },
+    {
+      "project": "enhanced-celestials-2-core",
+      "name": "Enhanced Celestials 2: Core",
+      "group": "core",
+      "file": "Enhanced-Celestials-2-Core-Fabric-26.3-5.0.0.1.jar",
+      "url": "https://cdn.modrinth.com/data/ugCWUHV9/versions/fPrTXyAO/Enhanced-Celestials-2-Core-Fabric-26.3-5.0.0.1.jar",
+      "sha512": "8582a89eb50f1f18a71c4f107f974550292db6d51c574d5e101b7f98e26917ede8b8ccbda8a2d4c78ce1dadfb70ab91e7c578f17f37d4c17441c0ecb448d9a79"
+    },
+    {
+      "project": "enhanced-celestials-2-default-lunar-events",
+      "name": "Enhanced Celestials 2: Default Lunar Events",
+      "group": "core",
+      "file": "Enhanced-Celestials-2-Default-Lunar-Events-Fabric-26.3-5.0.0.1.jar",
+      "url": "https://cdn.modrinth.com/data/19P0GlZk/versions/yubv1rmD/Enhanced-Celestials-2-Default-Lunar-Events-Fabric-26.3-5.0.0.1.jar",
+      "sha512": "18969b171b3a9350dd1f4c88113c430310bcfdf3843642989b52a1dd1a05b2b1936e0a63b85de9512ef68e086c2660f7934c5444617700d867ac29630ba7ff0e"
     },
     {
       "project": "entityculling",
@@ -130,6 +194,14 @@
       "sha512": "f975535e561285898163e7512008fe61ffaac66b6fc60a4e4763d0f2279617f75900d7a2ab2708d8dc348337119df61d2783aa101a9f1a24020f99888aa0d457"
     },
     {
+      "project": "hardcore-revival",
+      "name": "Hardcore Revival",
+      "group": "core",
+      "file": "hardcorerevival-fabric-26.3-26.3.0.1.jar",
+      "url": "https://cdn.modrinth.com/data/HqKoXaXz/versions/9d4cslv4/hardcorerevival-fabric-26.3-26.3.0.1.jar",
+      "sha512": "89df9da2716ef91234568123ab62bcc62f320956eb8355ea88e1eb5cbe317447b44e47c8a943a1735556b7e3a9a8a7b9989827d72f2b394c1cb9b776c1204638"
+    },
+    {
       "project": "immediatelyfast",
       "name": "ImmediatelyFast",
       "group": "core",
@@ -186,12 +258,28 @@
       "sha512": "d10bd40de3f5c109558e48f3a9b1c1194d9b5dd53350322981e487fc3b694ced328318e4fd31dfa5f19bf665a79ea2faaa464adcda8de7af47514d98abd5daab"
     },
     {
+      "project": "more-delight",
+      "name": "More Delight (for Farmer's Delight)",
+      "group": "core",
+      "file": "moredelight-26.09.16-26.3-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/znHQQtuU/versions/pX0gsjqf/moredelight-26.09.16-26.3-fabric.jar",
+      "sha512": "8b6a39e7e69129af1829d4ca17ebb8533a55c22c52f96beadc98706e6e44d1fbb3c527b1354c81eeb6886433a9d7deec47cab300dc3a47b1d70ac2ea8b9443e6"
+    },
+    {
       "project": "mouse-tweaks",
       "name": "Mouse Tweaks",
       "group": "core",
       "file": "MouseTweaks-fabric-mc26.3-2.31.jar",
       "url": "https://cdn.modrinth.com/data/aC3cM3Vq/versions/LeMuMhLv/MouseTweaks-fabric-mc26.3-2.31.jar",
       "sha512": "61c011308b5d1d0b2163473cbbc1ad0f1b3ac873b77e3e9ff67ccb437a946fbe5f34077281ebd2b91647324969d319f6499ac4b319cfcb9ea027bac47a52c081"
+    },
+    {
+      "project": "my-nethers-delight-refabricated",
+      "name": "My Nether's Delight Refabricated",
+      "group": "core",
+      "file": "mynethersdelight-3.3.0-1.10.4-fabric+26.3.jar",
+      "url": "https://cdn.modrinth.com/data/uIOfYdnw/versions/sBa1yoLe/mynethersdelight-3.3.0-1.10.4-fabric%2B26.3.jar",
+      "sha512": "7024d203d8876fa40d16293dba0ce936f5efe7c3a536a7313ddd6b21992962da2ae666b1b8149bbc9c00d2fc374ce9f52626ceed7ad44c042a05534d107e46f0"
     },
     {
       "project": "placeholder-api",
@@ -234,6 +322,14 @@
       "sha512": "2cd810b93308e3bf9e52276131315d2a887c1c7bf4767581c58e37863171794e67a48d4eb097b21a310ecd93ab544b32ecda1ac5438b0fc1c33ffa2a40fbb0fc"
     },
     {
+      "project": "storage-delight",
+      "name": "Storage Delight",
+      "group": "core",
+      "file": "storagedelight-26.10.05-26.3-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/LTTvOp5L/versions/Dvt58c6k/storagedelight-26.10.05-26.3-fabric.jar",
+      "sha512": "47a79d3361bbf54b420b4af0fe702cad8219af4b99ea6d08f395dc343d83cc5225c11652f0a39926ca4c32d03850bad2b4a97a53aea1212f6510cdb1d1cfeddc"
+    },
+    {
       "project": "terrablender",
       "name": "TerraBlender",
       "group": "core",
@@ -250,6 +346,14 @@
       "sha512": "bd0469d23a80d1bbbb0a3696b3c1a62f90cc5ad16e4cc58fe9e0e08e7453c3015ff7619b1d429106a034279b46fe909a0962b6dc9e970920f717fc518d9e292d"
     },
     {
+      "project": "ubes-delight",
+      "name": "Ube's Delight",
+      "group": "core",
+      "file": "ubesdelight-fabric-26.3-0.4.15.jar",
+      "url": "https://cdn.modrinth.com/data/PYjpoAys/versions/iuTYZFPU/ubesdelight-fabric-26.3-0.4.15.jar",
+      "sha512": "57469b91ea91423f9003dc047339aadb3569ec079c7742c65d5e37475b9477d124f4d30d3acaf7d36e1085f896c96915d5706fdf17e943e40fd841010c9c06bd"
+    },
+    {
       "project": "yacl",
       "name": "YetAnotherConfigLib (YACL)",
       "group": "core",
@@ -264,46 +368,6 @@
       "file": "controlify-4.1.0+mc26.3-universal.jar",
       "url": "https://cdn.modrinth.com/data/DOUdJVEm/versions/akeyAzcM/controlify-4.1.0%2Bmc26.3-universal.jar",
       "sha512": "b696b722e88d545f84a92547ea7c34988522cc8b4f185c1ca11f2f4ca534e7a0c6622bb114a921d107f3bde8e4f4c480fb7dbc79e5e1a84b57f3c2ca5254f60c"
-    },
-    {
-      "project": "cultural-delights",
-      "name": "Cultural Delights",
-      "group": "extras",
-      "file": "culturaldelights-26.3-0.19.8.5-refabricated.jar",
-      "url": "https://cdn.modrinth.com/data/YttyNOFA/versions/6FuNH4o1/culturaldelights-26.3-0.19.8.5-refabricated.jar",
-      "sha512": "b1a1d9179baebce0b335120d9263aa232592f71ea1a790c50f995159cb0602a40449022f8d62240fb9ae7befd532325335d745e1b361b8959d4b6d2a480255be"
-    },
-    {
-      "project": "delight-lib",
-      "name": "Delight Lib",
-      "group": "extras",
-      "file": "delightlib-26.09.16-26.3-fabric.jar",
-      "url": "https://cdn.modrinth.com/data/rmDY6fYt/versions/dABf1m0k/delightlib-26.09.16-26.3-fabric.jar",
-      "sha512": "644e9a4a518db04aa448f28d6403bceb8d652fd8f538bb9022676d0367057f90099355281f09dcf8e355fc9db1c924296984e1452256129e23617ae7c6620adc"
-    },
-    {
-      "project": "more-delight",
-      "name": "More Delight (for Farmer's Delight)",
-      "group": "extras",
-      "file": "moredelight-26.09.16-26.3-fabric.jar",
-      "url": "https://cdn.modrinth.com/data/znHQQtuU/versions/pX0gsjqf/moredelight-26.09.16-26.3-fabric.jar",
-      "sha512": "8b6a39e7e69129af1829d4ca17ebb8533a55c22c52f96beadc98706e6e44d1fbb3c527b1354c81eeb6886433a9d7deec47cab300dc3a47b1d70ac2ea8b9443e6"
-    },
-    {
-      "project": "storage-delight",
-      "name": "Storage Delight",
-      "group": "extras",
-      "file": "storagedelight-26.10.05-26.3-fabric.jar",
-      "url": "https://cdn.modrinth.com/data/LTTvOp5L/versions/Dvt58c6k/storagedelight-26.10.05-26.3-fabric.jar",
-      "sha512": "47a79d3361bbf54b420b4af0fe702cad8219af4b99ea6d08f395dc343d83cc5225c11652f0a39926ca4c32d03850bad2b4a97a53aea1212f6510cdb1d1cfeddc"
-    },
-    {
-      "project": "ubes-delight",
-      "name": "Ube's Delight",
-      "group": "extras",
-      "file": "ubesdelight-fabric-26.3-0.4.15.jar",
-      "url": "https://cdn.modrinth.com/data/PYjpoAys/versions/iuTYZFPU/ubesdelight-fabric-26.3-0.4.15.jar",
-      "sha512": "57469b91ea91423f9003dc047339aadb3569ec079c7742c65d5e37475b9477d124f4d30d3acaf7d36e1085f896c96915d5706fdf17e943e40fd841010c9c06bd"
     },
     {
       "project": "iris",

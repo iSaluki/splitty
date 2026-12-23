@@ -20,7 +20,6 @@
 #
 # Usage: scripts/setup-fedora.sh [options]
 #   --modpack          Install the farming and food modpack (see modpack/README.md)
-#   --extras           With --modpack: also add Cultural, Ube's, More and Storage Delight
 #   --shaders          With --modpack: also add Iris (no shader pack, shaders stay off)
 #   --splitty-jar PATH Use this Splitty jar
 #   --p2-name NAME     Player 2's offline name (default: Player2)
@@ -43,7 +42,6 @@ LAUNCHER_NAME="Splitty Split Screen"
 P2_NAME="Player2"
 MEMORY_MB=""
 MODPACK=0
-EXTRAS=0
 SHADERS=0
 LAYOUT="top_bottom"
 SKIP_SYSTEM=0
@@ -67,7 +65,7 @@ confirm() {
 while [ $# -gt 0 ]; do
 	case "$1" in
 		--modpack) MODPACK=1; shift ;;
-		--extras) EXTRAS=1; shift ;;
+		--extras) shift ;; # Part of the modpack since 1.1.4; still accepted.
 		--shaders) SHADERS=1; shift ;;
 		--splitty-jar) SPLITTY_JAR="${2:?--splitty-jar needs a value}"; shift 2 ;;
 		--p2-name) P2_NAME="${2:?--p2-name needs a value}"; shift 2 ;;
@@ -86,8 +84,8 @@ if [ "$MODPACK" -eq 1 ]; then
 	LAUNCHER_ID="splitty-pack"
 	LAUNCHER_NAME="Splitty Modpack"
 	: "${MEMORY_MB:=6144}"
-elif [ "$EXTRAS" -eq 1 ] || [ "$SHADERS" -eq 1 ]; then
-	die "--extras and --shaders need --modpack"
+elif [ "$SHADERS" -eq 1 ]; then
+	die "--shaders needs --modpack"
 fi
 : "${MEMORY_MB:=4096}"
 
@@ -209,7 +207,7 @@ bold "Creating Prism instances"
 PRISM_DATA="$HOME/.var/app/$APP_ID/data/PrismLauncher"
 mkdir -p "$PRISM_DATA"
 
-export MODPACK EXTRAS SHADERS ROOT_DIR TMP_DIR
+export MODPACK SHADERS ROOT_DIR TMP_DIR
 export PRISM_DATA MC_VERSION SPLITTY_REPO P1_ID P2_ID MEMORY_MB LAYOUT SPLITTY_JAR
 python3 -I - << 'PYTHON'
 import concurrent.futures, glob, hashlib, json, os, re, shutil, sys, urllib.error, urllib.parse, urllib.request, zipfile
@@ -407,8 +405,6 @@ def modpack_mods():
     if lock["minecraft"] != MC:
         sys.exit("modpack/mods.json is for Minecraft %s, not %s" % (lock["minecraft"], MC))
     groups = {"core"}
-    if os.environ["EXTRAS"] == "1":
-        groups.add("extras")
     if os.environ["SHADERS"] == "1":
         groups.add("shaders")
     wanted = [m for m in lock["modrinth"] if m["group"] in groups | {"player2"}]
@@ -444,9 +440,13 @@ def seed_modpack_instance(game, old_id):
                 shutil.copytree(src, dest)
             elif os.path.isfile(src) and not os.path.exists(dest):
                 shutil.copyfile(src, dest)
+
+
+def write_pack_defaults(game):
     for name, text in PACK_DEFAULTS.items():
         dest = os.path.join(game, name)
         if not os.path.exists(dest):
+            os.makedirs(os.path.dirname(dest), exist_ok=True)
             with open(dest, "w") as f:
                 f.write(text)
 
@@ -495,8 +495,10 @@ def setup_instance(inst_id, title, role, mods, old_id):
     with open(managed, "w") as f:
         f.write("\n".join(m["name"] for m in mods) + "\n")
 
-    if MODPACK and fresh:
-        seed_modpack_instance(game, old_id)
+    if MODPACK:
+        if fresh:
+            seed_modpack_instance(game, old_id)
+        write_pack_defaults(game)
 
     with open(os.path.join(root, "mmc-pack.json"), "w") as f:
         json.dump({"formatVersion": 1, "components": components}, f, indent=4)
