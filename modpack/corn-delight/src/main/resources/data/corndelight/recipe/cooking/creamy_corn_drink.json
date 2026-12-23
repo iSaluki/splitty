@@ -1,0 +1,15 @@
+{
+  "type": "farmersdelight:cooking",
+  "ingredients": [
+    "#c:crops/corn",
+    "#c:drinks/milk",
+    "minecraft:sugar"
+  ],
+  "recipe_book_tab": "drinks",
+  "result": {
+    "count": 1,
+    "id": "corndelight:creamy_corn_drink"
+  },
+  "experience": 0.35,
+  "cookingtime": 200
+}

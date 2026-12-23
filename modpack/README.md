@@ -1,0 +1,62 @@
+# Splitty modpack
+
+Farming, food, animals and biomes for two players on one PC. Minecraft 26.3, Fabric.
+
+## Install (Fedora, Prism Launcher Flatpak)
+
+Download `splitty-modpack.zip` from the [Releases page](https://github.com/iSaluki/splitty/releases) to
+`~/Downloads`, close Prism, then run:
+
+```sh
+unzip -o ~/Downloads/splitty-modpack.zip -d ~ && ~/splitty-modpack/scripts/setup-fedora.sh --modpack
+```
+
+Start **Splitty Modpack** from the app menu. The script creates its own two instances (`SplittyPack-P1` and
+`SplittyPack-P2`), so existing Splitty instances and worlds are left alone. Run it again to update.
+
+- `--extras` also installs Cultural Delights, Ube's Delight, More Delight and Storage Delight.
+- `--shaders` also installs Iris. No shader pack is included and shaders start off.
+- `--memory MB` sets the memory per game (default 6144).
+
+Delightful and Hearth and Harvest can only be downloaded from CurseForge. The script uses the copies in any
+Prism instance or `~/Downloads` (including inside a zip). If it can't find them, it shows the links and waits.
+
+From a clone, run `./gradlew build` (JDK 25) first, then `scripts/setup-fedora.sh --modpack`.
+
+## What's in it
+
+Exact versions are pinned in [`mods.json`](mods.json).
+
+| Wanted | In the pack |
+|---|---|
+| Farmer's Delight | Farmer's Delight Refabricated |
+| Biomes O' Plenty | Biomes O' Plenty |
+| Farmer's Delight x Biomes O' Plenty | Delightful, Chopper's Delight and `compat/` |
+| Alex's Animals | Alex's Mobs Continued |
+| Rustic Delight | Rustic Delight |
+| Hearth and Harvest | Hearth and Harvest (Fabric port) |
+| Brewin' and Chewin' | Brewin' and Chewin' (Fly) |
+| Veggies Delight | ported here: `veggies-delight/` |
+| Corn Delight | ported here: `corn-delight/` |
+| Aquaculture 2, Aquaculture Delight | Fish of Thieves and `compat/`. The originals are All Rights Reserved, so they can't be ported. |
+| Fruits Delight | Fruitful Fun, and the berries and grapes in Hearth and Harvest. The original has about 150 classes and needs a library that isn't on Fabric 26.3. |
+
+Also included: Roughly Enough Items, AppleSkin, Jade, Mod Menu, Mouse Tweaks, Sodium, Sodium Extra, Lithium,
+FerriteCore, EntityCulling and ImmediatelyFast. Player 2 also gets Controlify.
+
+## What `compat/` does
+
+- **Delightful with Brewin' and Chewin'.** Delightful's keg recipes use an old format. Minecraft 26.3 treats
+  an unreadable recipe as fatal, so New World hung on "Preparing for world creation". They're replaced with
+  corrected ones.
+- **Biomes O' Plenty wood.** Cabinets for all 14 woods, log and wood stripping on the cutting board (with tree
+  bark), and salvaging of doors, signs and similar.
+- **Fish of Thieves.** All ten fish can be cut into fillets, and work in every recipe that takes raw or cooked
+  fish.
+- **Alex's Mobs.** Catfish, flying fish, kangaroo meat and moose ribs can be cut, and count as fish or beef.
+  Boiled emu egg counts as cooked egg.
+- **Fruit.** Fruitful Fun, Fish of Thieves and Alex's Mobs fruit work in other mods' fruit recipes.
+- **Corn crates.** Each mod's crate only takes its own corn, so nine corn never has two possible results.
+
+The mod licences apply to the mods. Veggies Delight is by mehdinoui and Corn Delight by KreloX and contributors,
+both MIT; see each folder's `LICENSE`.

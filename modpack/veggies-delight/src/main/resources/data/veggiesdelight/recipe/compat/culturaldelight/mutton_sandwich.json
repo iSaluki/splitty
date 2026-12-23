@@ -1,0 +1,21 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "culturaldelights"
+      ]
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "#c:foods/bread",
+    "#c:foods/cooked_mutton",
+    "#c:foods/cooked_egg",
+    "veggiesdelight:turnip"
+  ],
+  "result": {
+    "count": 1,
+    "id": "culturaldelights:mutton_sandwich"
+  }
+}

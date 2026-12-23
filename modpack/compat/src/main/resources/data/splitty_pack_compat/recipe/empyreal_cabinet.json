@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "fd_cabinet",
+  "key": {
+    "D": "biomesoplenty:empyreal_trapdoor",
+    "_": "biomesoplenty:empyreal_slab"
+  },
+  "pattern": [
+    "___",
+    "D D",
+    "___"
+  ],
+  "result": {
+    "id": "splitty_pack_compat:empyreal_cabinet"
+  }
+}

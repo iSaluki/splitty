@@ -1,0 +1,20 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "moredelight"
+      ]
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#c:foods/bread",
+    "veggiesdelight:cooked_vegetarian_patty"
+  ],
+  "result": {
+    "count": 1,
+    "id": "moredelight:simple_hamburger"
+  }
+}

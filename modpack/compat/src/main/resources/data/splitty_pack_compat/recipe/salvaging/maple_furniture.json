@@ -1,0 +1,35 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    [
+      "biomesoplenty:maple_door",
+      "biomesoplenty:maple_trapdoor",
+      "biomesoplenty:maple_sign",
+      "biomesoplenty:maple_hanging_sign",
+      "biomesoplenty:maple_fence",
+      "biomesoplenty:maple_fence_gate",
+      "biomesoplenty:maple_pressure_plate",
+      "biomesoplenty:maple_button",
+      "biomesoplenty:maple_boat",
+      "splitty_pack_compat:maple_cabinet"
+    ]
+  ],
+  "result": [
+    {
+      "chance": 0.75,
+      "item": {
+        "id": "biomesoplenty:maple_planks"
+      }
+    }
+  ],
+  "tool": {
+    "fabric:type": "fabric:any",
+    "ingredients": [
+      {
+        "fabric:type": "farmersdelight:item_ability",
+        "action": "axe_dig"
+      },
+      "#minecraft:axes"
+    ]
+  }
+}

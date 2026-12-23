@@ -1,0 +1,13 @@
+{
+  "type": "farmersdelight:cooking",
+  "ingredients": [
+    "#c:crops/corn"
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "count": 1,
+    "id": "corndelight:boiled_corn"
+  },
+  "experience": 0.15,
+  "cookingtime": 100
+}

@@ -1,0 +1,23 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "corndelight"
+      ]
+    }
+  ],
+  "type": "farmersdelight:cooking",
+  "ingredients": [
+    "corndelight:cornbread",
+    "#c:foods/vegetable",
+    "veggiesdelight:baked_sweet_potato",
+    "minecraft:sweet_berries"
+  ],
+  "result": {
+    "id": "corndelight:cornbread_stuffing"
+  },
+  "recipe_book_tab": "meals",
+  "experience": 0.5,
+  "cookingtime": 200
+}

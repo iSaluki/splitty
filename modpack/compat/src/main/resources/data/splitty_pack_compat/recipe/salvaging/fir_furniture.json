@@ -1,0 +1,35 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    [
+      "biomesoplenty:fir_door",
+      "biomesoplenty:fir_trapdoor",
+      "biomesoplenty:fir_sign",
+      "biomesoplenty:fir_hanging_sign",
+      "biomesoplenty:fir_fence",
+      "biomesoplenty:fir_fence_gate",
+      "biomesoplenty:fir_pressure_plate",
+      "biomesoplenty:fir_button",
+      "biomesoplenty:fir_boat",
+      "splitty_pack_compat:fir_cabinet"
+    ]
+  ],
+  "result": [
+    {
+      "chance": 0.75,
+      "item": {
+        "id": "biomesoplenty:fir_planks"
+      }
+    }
+  ],
+  "tool": {
+    "fabric:type": "fabric:any",
+    "ingredients": [
+      {
+        "fabric:type": "farmersdelight:item_ability",
+        "action": "axe_dig"
+      },
+      "#minecraft:axes"
+    ]
+  }
+}

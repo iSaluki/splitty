@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#c:foods/dough",
+    "#c:crops/onion",
+    {
+      "fabric:type": "fabric:any",
+      "ingredients": [
+        "#c:crops/broccoli",
+        "#c:foods/leafy_green"
+      ]
+    },
+    {
+      "fabric:type": "fabric:any",
+      "ingredients": [
+        "veggiesdelight:smoked_bellpepper",
+        "veggiesdelight:roasted_zucchini",
+        "#c:mushrooms"
+      ]
+    },
+    "farmersdelight:cooked_rice"
+  ],
+  "result": {
+    "count": 1,
+    "id": "veggiesdelight:vegetables_wrap"
+  }
+}

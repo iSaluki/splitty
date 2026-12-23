@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#c:foods/bread",
+    "#c:crops/zucchini",
+    "#c:foods/leafy_green",
+    "#c:crops/tomato"
+  ],
+  "result": {
+    "count": 1,
+    "id": "veggiesdelight:zucchini_sandwich"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    "veggiesdelight:wild_turnips"
+  ],
+  "result": [
+    {
+      "item": {
+        "count": 1,
+        "id": "veggiesdelight:turnip_seeds"
+      }
+    },
+    {
+      "chance": 0.5,
+      "item": {
+        "count": 1,
+        "id": "minecraft:magenta_dye"
+      }
+    }
+  ],
+  "tool": "#c:tools/knife"
+}

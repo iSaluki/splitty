@@ -1,0 +1,9 @@
+{
+  "values": [
+    "corndelight:corn_seeds",
+    {
+      "id": "hearthandharvest:corn_kernels",
+      "required": false
+    }
+  ]
+}

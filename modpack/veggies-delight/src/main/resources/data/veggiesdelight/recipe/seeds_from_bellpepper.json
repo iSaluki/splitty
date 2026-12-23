@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "veggiesdelight:bellpepper"
+  ],
+  "result": {
+    "count": 1,
+    "id": "veggiesdelight:bellpepper_seeds"
+  }
+}

@@ -1,0 +1,9 @@
+plugins {
+	id 'net.fabricmc.fabric-loom'
+}
+
+base {
+	archivesName = 'pack-compat'
+}
+
+apply from: '../common.gradle'

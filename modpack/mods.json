@@ -1,0 +1,323 @@
+{
+  "minecraft": "26.3",
+  "modrinth": [
+    {
+      "project": "alexs-mobs-continued",
+      "name": "Alex's Mobs Continued",
+      "group": "core",
+      "file": "alexsmobs-2.3.0-fabric+26.3.jar",
+      "url": "https://cdn.modrinth.com/data/kYIaHHfw/versions/1jVAk1Au/alexsmobs-2.3.0-fabric%2B26.3.jar",
+      "sha512": "a890f8b2b3aa2d108d9d7932eaafef252028f380d79e46396d6835c1675362706a4f40ea3a9d53e61ac867d77fc7e2e418de10163456215bb0316958806dda82"
+    },
+    {
+      "project": "appleskin",
+      "name": "AppleSkin",
+      "group": "core",
+      "file": "appleskin-fabric-mc26.3-3.0.10.jar",
+      "url": "https://cdn.modrinth.com/data/EsAfCjCV/versions/PHjDtQay/appleskin-fabric-mc26.3-3.0.10.jar",
+      "sha512": "17d257af419b7530aa8617c2e8c0e4bbfabcf888f26655790e0188e7957e0bcd931f85f9a4c69fd27e889dee5082cf7b2b8741a14a6ed4425e9ef4bfe13a8b8c"
+    },
+    {
+      "project": "architectury-api",
+      "name": "Architectury API",
+      "group": "core",
+      "file": "architectury-fabric-22.1.8.jar",
+      "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/5lqcSxzc/architectury-fabric-22.1.8.jar",
+      "sha512": "246e653a84d69f6f2e97485b2bb102f685e4012b0f4fd43138f1a983397d68b2a82e01f9c8fb95108e1c502aa4e96acbf444c78c0509d20cc197d1fab5b21a3c"
+    },
+    {
+      "project": "biomes-o-plenty",
+      "name": "Biomes O' Plenty",
+      "group": "core",
+      "file": "BiomesOPlenty-fabric-26.3-26.3.0.0.21.jar",
+      "url": "https://cdn.modrinth.com/data/HXF82T3G/versions/DdHnfIrt/BiomesOPlenty-fabric-26.3-26.3.0.0.21.jar",
+      "sha512": "6a0b2ed06345f1487e802c1251a2c941a73e8f5ea649fb324fb4220bb6300289951b4004f88f736b700a24239113ffb74752fb12a8bf21a91e5c15b36b9b9d13"
+    },
+    {
+      "project": "brewin-and-chewin-fly",
+      "name": "Brewin' And Chewin' Fly",
+      "group": "core",
+      "file": "BrewinAndChewin-Fly-4.5.5-fly+26.3.jar",
+      "url": "https://cdn.modrinth.com/data/WMnDGXW8/versions/CUu2Fyye/BrewinAndChewin-Fly-4.5.5-fly%2B26.3.jar",
+      "sha512": "e0e01d0474b96f19ecabc81719d53301f0b21baeeb225de79e241e3ba9124cbc509cafdee5211dc0ae203499ef4a7c2bd547e9ab930b9099a04729726e7afbff"
+    },
+    {
+      "project": "choppers-delight",
+      "name": "Chopper's Delight",
+      "group": "core",
+      "file": "choppersdelight-fabric-26.3-1.2.1.jar",
+      "url": "https://cdn.modrinth.com/data/5Ngo9jUy/versions/WXuxgPlk/choppersdelight-fabric-26.3-1.2.1.jar",
+      "sha512": "be4a2adb69c0c7c719252392ea1a2ae243adcd940b3b8b0401cf73464cc6c3f11848665fa3e3a8d1f941a48af964d80df6d13caee944cfbc41344508f68b5fc5"
+    },
+    {
+      "project": "cloth-config",
+      "name": "Cloth Config API",
+      "group": "core",
+      "file": "cloth-config-fabric-26.3.172.jar",
+      "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/vlfDgGDj/cloth-config-fabric-26.3.172.jar",
+      "sha512": "cc6b872837c1c9080a506293cc14dfc9144fa6bc1d0c28ad4cd8ecc88449e71353f30276f7b76078cf06f29cb4b63027c0062955f2ecefc80302f694aad421fc"
+    },
+    {
+      "project": "codxlib",
+      "name": "CodxLib",
+      "group": "core",
+      "file": "codxlib-1.6.1-fabric+26.3.jar",
+      "url": "https://cdn.modrinth.com/data/6oyMM4yX/versions/W7Cpzahs/codxlib-1.6.1-fabric%2B26.3.jar",
+      "sha512": "ecea04cc5957dbe9b870f54918ad5a3d1df7c6286c815ea5589559cd39c1b170fbbc5549499515932a19da065634cac963d7f05d57a353be8b8ce97913cb5242"
+    },
+    {
+      "project": "entityculling",
+      "name": "Entity Culling",
+      "group": "core",
+      "file": "entityculling-fabric-1.12.3-mc26.3.jar",
+      "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/GhNW7PQ9/entityculling-fabric-1.12.3-mc26.3.jar",
+      "sha512": "a24630490778a954c48965e5ded3fe9f095389cd5617b839bb95365cd6fdb2b0cf371df693cd9f71d1e9027fefcbd6161f748d959981ebdd4e6b66b3eeeb41e4"
+    },
+    {
+      "project": "fabric-api",
+      "name": "Fabric API",
+      "group": "core",
+      "file": "fabric-api-0.170.0+26.3.jar",
+      "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/uim1dISX/fabric-api-0.170.0%2B26.3.jar",
+      "sha512": "a6788f663f7ab3744611952a1515d61373beb09d8db2f2646003c0260773da8300f6081eb8b67d485a2a7472b42093b85fb8fade63c4cd0284e24c755c49e854"
+    },
+    {
+      "project": "farmers-delight-refabricated",
+      "name": "Farmer's Delight Refabricated",
+      "group": "core",
+      "file": "FarmersDelight-26.3-3.6.32+refabricated.jar",
+      "url": "https://cdn.modrinth.com/data/7vxePowz/versions/DgSkU0Wt/FarmersDelight-26.3-3.6.32%2Brefabricated.jar",
+      "sha512": "39c9233559dfed0a43d56b45a846fca0a7f491b1e33e4e58871f7eca8985790952d236138d5d059c01dc25b966de738a4eada0a814fb5824f9a1971e8b1c33be"
+    },
+    {
+      "project": "ferrite-core",
+      "name": "FerriteCore",
+      "group": "core",
+      "file": "ferritecore-9.0.0-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/d5ddUdiB/ferritecore-9.0.0-fabric.jar",
+      "sha512": "d81fa97e11784c19d42f89c2f433831d007603dd7193cee45fa177e4a6a9c52b384b198586e04a0f7f63cd996fed713322578bde9a8db57e1188854ae5cbe584"
+    },
+    {
+      "project": "fish-of-thieves",
+      "name": "Fish of Thieves",
+      "group": "core",
+      "file": "fish_of_thieves-mc26.3-v26.3.1.3-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/BzOTnuqM/versions/6TA8ZJB6/fish_of_thieves-mc26.3-v26.3.1.3-fabric.jar",
+      "sha512": "a4ff2f0f97714b65c7e77632a9d692f43249d2e6f08235c4bf28cb1d8c1dc19a1938c1425b188953c5feb8ef5760ca6553e10351aaebc27fe2610e715aece288"
+    },
+    {
+      "project": "fruitful-fun",
+      "name": "Fruitful Fun \ud83c\udf4a",
+      "group": "core",
+      "file": "FruitfulFun-mc26.3-Fabric-26.3.1.jar",
+      "url": "https://cdn.modrinth.com/data/4bZDWNlG/versions/SWnJOQ4F/FruitfulFun-mc26.3-Fabric-26.3.1.jar",
+      "sha512": "aa9e8e4aa1312b0d58d4ff84a5dfc9503f474d798534c9ce3a3d5c90e2947dd5c4fcc60d265991fe42fb9c059774908d555f3d2a86b54643f4f6363ed66f51d2"
+    },
+    {
+      "project": "glitchcore",
+      "name": "GlitchCore",
+      "group": "core",
+      "file": "GlitchCore-fabric-26.3-26.3.0.0.5.jar",
+      "url": "https://cdn.modrinth.com/data/s3dmwKy5/versions/kfFeDnrp/GlitchCore-fabric-26.3-26.3.0.0.5.jar",
+      "sha512": "f975535e561285898163e7512008fe61ffaac66b6fc60a4e4763d0f2279617f75900d7a2ab2708d8dc348337119df61d2783aa101a9f1a24020f99888aa0d457"
+    },
+    {
+      "project": "immediatelyfast",
+      "name": "ImmediatelyFast",
+      "group": "core",
+      "file": "ImmediatelyFast-Fabric-1.17.2+26.3.jar",
+      "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/T5V2fmpY/ImmediatelyFast-Fabric-1.17.2%2B26.3.jar",
+      "sha512": "e245c1039c6889a6a3aba8ada497208ba089883dc200641648f27daadcdd8b8597dea99143858ebbc3c3bbc427354803f4f6aa500bc2e98d8d9455d3dc9b4d77"
+    },
+    {
+      "project": "jade",
+      "name": "Jade \ud83d\udd0d",
+      "group": "core",
+      "file": "Jade-mc26.3-Fabric-26.3.5.jar",
+      "url": "https://cdn.modrinth.com/data/nvQzSEkH/versions/71CTWqdE/Jade-mc26.3-Fabric-26.3.5.jar",
+      "sha512": "2e7331e62eb6658268ae92dc42de8b469f50dd6c6a9d2546a6f649bae97c2cdfd8d4c1560948cf46269175d2c79c6c47a36a02685e39d476768d18fbb2a28703"
+    },
+    {
+      "project": "kiwi",
+      "name": "Kiwi \ud83e\udd5d",
+      "group": "core",
+      "file": "Kiwi-mc26.3-Fabric-26.3.3.jar",
+      "url": "https://cdn.modrinth.com/data/ufdDoWPd/versions/snxtNpZX/Kiwi-mc26.3-Fabric-26.3.3.jar",
+      "sha512": "bfc2b567fc8b7bc2f1f90c0566675b0d772a8156ac9a515f7e2f41805cfd232b68c1345fac548c28471108df87cc384ce667aa028cbba7466f6bd98de401ddb6"
+    },
+    {
+      "project": "lithium",
+      "name": "Lithium",
+      "group": "core",
+      "file": "lithium-fabric-0.26.6+mc26.3.jar",
+      "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/W9og9eYF/lithium-fabric-0.26.6%2Bmc26.3.jar",
+      "sha512": "4c607a6088867b424d3b1ada329dc073090c617f85ca4eb8311bf415e57a499d4c0b02d6fbe3a54cadbe57b36cca6e16871371982dc4316bf37075fa95558403"
+    },
+    {
+      "project": "lychee",
+      "name": "Lychee",
+      "group": "core",
+      "file": "Lychee-mc26.3-Fabric-26.3.0.jar",
+      "url": "https://cdn.modrinth.com/data/TdN6LxjM/versions/OpipEsM9/Lychee-mc26.3-Fabric-26.3.0.jar",
+      "sha512": "b7ca85fd1bae541851730b2550cf46ffd80c6ebdfb854954887ee37d01955971a757c4bae863cacf884464855bb4356743c98da1202e6772572ef9829ef6cd76"
+    },
+    {
+      "project": "modmenu",
+      "name": "Mod Menu",
+      "group": "core",
+      "file": "modmenu-21.0.3.jar",
+      "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/l3vdx2pJ/modmenu-21.0.3.jar",
+      "sha512": "571e6426c5b1c1ef948a7d98d42a57c24db115ac95ee9da9cab6a48cd153687fd51d248565ab501b6b042a6fbb436ee362b647a1adac887313f0c36492b6005b"
+    },
+    {
+      "project": "modonomicon",
+      "name": "Modonomicon",
+      "group": "core",
+      "file": "modonomicon-26.3-fabric-2.26.0.jar",
+      "url": "https://cdn.modrinth.com/data/692GClaE/versions/OB9lHp3A/modonomicon-26.3-fabric-2.26.0.jar",
+      "sha512": "d10bd40de3f5c109558e48f3a9b1c1194d9b5dd53350322981e487fc3b694ced328318e4fd31dfa5f19bf665a79ea2faaa464adcda8de7af47514d98abd5daab"
+    },
+    {
+      "project": "mouse-tweaks",
+      "name": "Mouse Tweaks",
+      "group": "core",
+      "file": "MouseTweaks-fabric-mc26.3-2.31.jar",
+      "url": "https://cdn.modrinth.com/data/aC3cM3Vq/versions/LeMuMhLv/MouseTweaks-fabric-mc26.3-2.31.jar",
+      "sha512": "61c011308b5d1d0b2163473cbbc1ad0f1b3ac873b77e3e9ff67ccb437a946fbe5f34077281ebd2b91647324969d319f6499ac4b319cfcb9ea027bac47a52c081"
+    },
+    {
+      "project": "placeholder-api",
+      "name": "Text Placeholder API",
+      "group": "core",
+      "file": "placeholder-api-3.2.0+26.3.jar",
+      "url": "https://cdn.modrinth.com/data/eXts2L7r/versions/lXytLqWj/placeholder-api-3.2.0%2B26.3.jar",
+      "sha512": "eb2bb31e51068aad2581b7864ea7b11b1209ba1c2b27551cd5837d9b312b818b73bb47c06374b46b99b73401c62c6b6c115f702c55aed6afd467ad8ad6448de4"
+    },
+    {
+      "project": "rei",
+      "name": "Roughly Enough Items (REI)",
+      "group": "core",
+      "file": "RoughlyEnoughItems-26.3.825.jar",
+      "url": "https://cdn.modrinth.com/data/nfn13YXA/versions/z1eONSUZ/RoughlyEnoughItems-26.3.825.jar",
+      "sha512": "c64969a2d7d0f98fd752514bcdb36f5d5920af8015ce1825875a50b062dbe715948462e11abdc19badec31c7fbf622dfff45883327494361ee7a762b34d805ad"
+    },
+    {
+      "project": "rustic-delight",
+      "name": "Rustic Delight",
+      "group": "core",
+      "file": "rusticdelight-fabric-26.3-1.7.0.jar",
+      "url": "https://cdn.modrinth.com/data/foa4fGIH/versions/ietejMuZ/rusticdelight-fabric-26.3-1.7.0.jar",
+      "sha512": "736b828e78fb14e79a0b57e01e206aa5ddc5bbdfd506bfe99882e17006b9d5488f548b2b49d97f8b92689f49109f2fa79338360df4a8f0dc32151ee30ba14189"
+    },
+    {
+      "project": "sodium",
+      "name": "Sodium",
+      "group": "core",
+      "file": "sodium-fabric-0.9.4+mc26.3.jar",
+      "url": "https://cdn.modrinth.com/data/AANobbMI/versions/WpLMZKBh/sodium-fabric-0.9.4%2Bmc26.3.jar",
+      "sha512": "d606baea4b347afd1b210e0d27a465946e0ca0a78af61dd25b620c54637e68bdb5bd2075ad9d58b14f859e7ed837babffd746ee3b51fe4e02c00aa09650d0c3b"
+    },
+    {
+      "project": "sodium-extra",
+      "name": "Sodium Extra",
+      "group": "core",
+      "file": "sodium-extra-fabric-0.9.7+mc26.3.jar",
+      "url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/x7dhlTg5/sodium-extra-fabric-0.9.7%2Bmc26.3.jar",
+      "sha512": "2cd810b93308e3bf9e52276131315d2a887c1c7bf4767581c58e37863171794e67a48d4eb097b21a310ecd93ab544b32ecda1ac5438b0fc1c33ffa2a40fbb0fc"
+    },
+    {
+      "project": "terrablender",
+      "name": "TerraBlender",
+      "group": "core",
+      "file": "TerraBlender-fabric-26.3-26.3.0.0.9.jar",
+      "url": "https://cdn.modrinth.com/data/kkmrDlKT/versions/xirJYe1V/TerraBlender-fabric-26.3-26.3.0.0.9.jar",
+      "sha512": "183f809fe992aaaaf4d84c594730b95b392338caf17b690debbb14434b23b46f5923cfcc5aecb81368ea06a299503a3738dcf942b7f179abd000f1312cf2cbdb"
+    },
+    {
+      "project": "yacl",
+      "name": "YetAnotherConfigLib (YACL)",
+      "group": "core",
+      "file": "yet_another_config_lib_v3-3.9.12+26.3-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/GAdyZJj9/yet_another_config_lib_v3-3.9.12%2B26.3-fabric.jar",
+      "sha512": "1972859c87846bccbb40cd5c13ca82ffd4542d403b22cac49c073ce8dceebbf7e0b100cb2531170fa1c00b887d0559603bc253321e80e54488a40772bb2eef2d"
+    },
+    {
+      "project": "controlify",
+      "name": "Controlify (Controller support)",
+      "group": "player2",
+      "file": "controlify-4.1.0+mc26.3-universal.jar",
+      "url": "https://cdn.modrinth.com/data/DOUdJVEm/versions/akeyAzcM/controlify-4.1.0%2Bmc26.3-universal.jar",
+      "sha512": "b696b722e88d545f84a92547ea7c34988522cc8b4f185c1ca11f2f4ca534e7a0c6622bb114a921d107f3bde8e4f4c480fb7dbc79e5e1a84b57f3c2ca5254f60c"
+    },
+    {
+      "project": "cultural-delights",
+      "name": "Cultural Delights",
+      "group": "extras",
+      "file": "culturaldelights-26.3-0.19.8.5-refabricated.jar",
+      "url": "https://cdn.modrinth.com/data/YttyNOFA/versions/6FuNH4o1/culturaldelights-26.3-0.19.8.5-refabricated.jar",
+      "sha512": "b1a1d9179baebce0b335120d9263aa232592f71ea1a790c50f995159cb0602a40449022f8d62240fb9ae7befd532325335d745e1b361b8959d4b6d2a480255be"
+    },
+    {
+      "project": "delight-lib",
+      "name": "Delight Lib",
+      "group": "extras",
+      "file": "delightlib-26.09.16-26.3-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/rmDY6fYt/versions/dABf1m0k/delightlib-26.09.16-26.3-fabric.jar",
+      "sha512": "644e9a4a518db04aa448f28d6403bceb8d652fd8f538bb9022676d0367057f90099355281f09dcf8e355fc9db1c924296984e1452256129e23617ae7c6620adc"
+    },
+    {
+      "project": "more-delight",
+      "name": "More Delight (for Farmer's Delight)",
+      "group": "extras",
+      "file": "moredelight-26.09.16-26.3-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/znHQQtuU/versions/pX0gsjqf/moredelight-26.09.16-26.3-fabric.jar",
+      "sha512": "8b6a39e7e69129af1829d4ca17ebb8533a55c22c52f96beadc98706e6e44d1fbb3c527b1354c81eeb6886433a9d7deec47cab300dc3a47b1d70ac2ea8b9443e6"
+    },
+    {
+      "project": "storage-delight",
+      "name": "Storage Delight",
+      "group": "extras",
+      "file": "storagedelight-26.10.05-26.3-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/LTTvOp5L/versions/Dvt58c6k/storagedelight-26.10.05-26.3-fabric.jar",
+      "sha512": "47a79d3361bbf54b420b4af0fe702cad8219af4b99ea6d08f395dc343d83cc5225c11652f0a39926ca4c32d03850bad2b4a97a53aea1212f6510cdb1d1cfeddc"
+    },
+    {
+      "project": "ubes-delight",
+      "name": "Ube's Delight",
+      "group": "extras",
+      "file": "ubesdelight-fabric-26.3-0.4.15.jar",
+      "url": "https://cdn.modrinth.com/data/PYjpoAys/versions/iuTYZFPU/ubesdelight-fabric-26.3-0.4.15.jar",
+      "sha512": "57469b91ea91423f9003dc047339aadb3569ec079c7742c65d5e37475b9477d124f4d30d3acaf7d36e1085f896c96915d5706fdf17e943e40fd841010c9c06bd"
+    },
+    {
+      "project": "iris",
+      "name": "Iris Shaders",
+      "group": "shaders",
+      "file": "iris-fabric-1.12.3+mc26.3.jar",
+      "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/fvZhQOqk/iris-fabric-1.12.3%2Bmc26.3.jar",
+      "sha512": "c6c3017eec6cf816bd672389d0332f2d3f99f54131aaf2c0644d2f8adc9251e6391d0a2228905d6b0b021f1dcb84ef532969ec495b258150080cbfb405510b3b"
+    }
+  ],
+  "curseforge": [
+    {
+      "name": "Delightful (Fabric)",
+      "file": "Delightful-fabric-26.3-3.8.2-fabric.6.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/delightful-fabric/files/10155948",
+      "size": 2567265,
+      "sha512": "ce7609b63afd1272fadff767d4d63d0c78fa8b469063462fc7a6b4298f17346786af5894c8a20805148c4d739fba354830a59d3fe06c500f0a3b6b44c0da88c7"
+    },
+    {
+      "name": "Hearth and Harvest (Fabric)",
+      "file": "hearthandharvest-fabric-26.3-1.4.4-fabric.4.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/hearth-and-harvest-fabric/files/10509627",
+      "size": 4277424,
+      "sha512": "9709f507ec615a7ff01d0f37ffd721269c1ccceac02475f1c788598b381cbb60b27b0f6d8afac1583d3850f7c57c5796a7d7e7b673bd0cbfc3fa2e6c5ac430c6"
+    }
+  ],
+  "bundled": [
+    "splitty",
+    "veggiesdelight-fabric",
+    "corndelight-fabric",
+    "pack-compat"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "moredelight"
+      ]
+    }
+  ],
+  "type": "farmersdelight:cooking",
+  "cookingtime": 400,
+  "experience": 1.0,
+  "ingredients": [
+    "moredelight:diced_potatoes",
+    "#c:foods/cooked_egg",
+    "#c:crops/tomato",
+    "#c:crops/garlic"
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "count": 1,
+    "id": "moredelight:diced_potatoes_with_egg_and_tomato"
+  }
+}

@@ -57,3 +57,28 @@ loom {
 		}
 	}
 }
+
+// Everything scripts/setup-fedora.sh --modpack needs, except the mods it downloads.
+tasks.register('modpackZip', Zip) {
+	archiveFileName = 'splitty-modpack.zip'
+	destinationDirectory = layout.buildDirectory.dir('modpack')
+	// The setup script picks the newest jar, so keep real dates.
+	preserveFileTimestamps = true
+	into('splitty-modpack') {
+		from('LICENSE')
+		into('scripts') {
+			from('scripts/setup-fedora.sh') { filePermissions { unix('755') } }
+		}
+		into('modpack') {
+			from('modpack/README.md', 'modpack/mods.json')
+		}
+		into('jars') {
+			from(tasks.named('jar'))
+			['veggies-delight', 'corn-delight', 'compat'].each { name ->
+				from(provider { project(":$name").tasks.named('jar') })
+			}
+		}
+	}
+}
+
+assemble.dependsOn('modpackZip')

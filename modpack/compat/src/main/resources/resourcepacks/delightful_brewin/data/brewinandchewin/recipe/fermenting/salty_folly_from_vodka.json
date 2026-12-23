@@ -1,0 +1,116 @@
+{
+  "type": "delightful:conditional",
+  "recipes": [
+    {
+      "fabric:load_conditions": [
+        {
+          "condition": "fabric:registry_contains",
+          "registry": "minecraft:item",
+          "values": [
+            "brewinandchewin:salty_folly"
+          ]
+        },
+        {
+          "condition": "fabric:not",
+          "value": {
+            "condition": "fabric:not",
+            "value": {
+              "condition": "delightful:tags_not_empty",
+              "registry": "minecraft:item",
+              "values": [
+                "c:salt"
+              ]
+            }
+          }
+        },
+        {
+          "condition": "fabric:registry_contains",
+          "registry": "minecraft:recipe_serializer",
+          "values": [
+            "brewinandchewin:keg_pouring"
+          ]
+        }
+      ],
+      "recipe": {
+        "type": "brewinandchewin:fermenting",
+        "base_fluid": {
+          "amount": 1000,
+          "ingredient": {
+            "id": "brewinandchewin:vodka"
+          },
+          "unit": "millibuckets"
+        },
+        "experience": 1.0,
+        "fermenting_time": 4800,
+        "ingredients": [
+          {
+            "fabric:type": "fabric:any",
+            "ingredients": [
+              "minecraft:sea_pickle",
+              "#c:salt"
+            ]
+          },
+          "minecraft:dried_kelp",
+          "minecraft:seagrass"
+        ],
+        "result": {
+          "amount": 1000,
+          "id": "brewinandchewin:salty_folly"
+        },
+        "temperature": 2,
+        "unit": "millibuckets"
+      }
+    },
+    {
+      "fabric:load_conditions": [
+        {
+          "condition": "fabric:registry_contains",
+          "registry": "minecraft:item",
+          "values": [
+            "brewinandchewin:salty_folly"
+          ]
+        },
+        {
+          "condition": "fabric:not",
+          "value": {
+            "condition": "delightful:tags_not_empty",
+            "registry": "minecraft:item",
+            "values": [
+              "c:salt"
+            ]
+          }
+        },
+        {
+          "condition": "fabric:registry_contains",
+          "registry": "minecraft:recipe_serializer",
+          "values": [
+            "brewinandchewin:keg_pouring"
+          ]
+        }
+      ],
+      "recipe": {
+        "type": "brewinandchewin:fermenting",
+        "base_fluid": {
+          "amount": 1000,
+          "ingredient": {
+            "id": "brewinandchewin:vodka"
+          },
+          "unit": "millibuckets"
+        },
+        "experience": 1.0,
+        "fermenting_time": 4800,
+        "ingredients": [
+          "minecraft:sea_pickle",
+          "minecraft:dried_kelp",
+          "minecraft:seagrass"
+        ],
+        "result": {
+          "amount": 1000,
+          "id": "brewinandchewin:salty_folly"
+        },
+        "temperature": 2,
+        "unit": "millibuckets"
+      }
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#c:tortilla",
+    "#c:crops/cabbage",
+    "#c:crops/onion",
+    "#corndelight:foods/tortilla_meats"
+  ],
+  "result": {
+    "count": 1,
+    "id": "corndelight:taco"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "farmersdelight:cooking",
+  "ingredients": [
+    "corndelight:cornbread_batter",
+    "#corndelight:foods/tortilla_meats"
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "count": 1,
+    "id": "corndelight:corn_dog"
+  },
+  "experience": 0.5,
+  "cookingtime": 100
+}

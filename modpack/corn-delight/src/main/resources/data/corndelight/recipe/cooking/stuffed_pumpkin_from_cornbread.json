@@ -1,0 +1,21 @@
+{
+  "type": "farmersdelight:cooking",
+  "ingredients": [
+    "corndelight:cornbread",
+    "#c:foods/vegetable",
+    "farmersdelight:tomato_sauce",
+    "farmersdelight:brown_mushroom_colony",
+    "minecraft:sweet_berries"
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "count": 1,
+    "id": "farmersdelight:stuffed_pumpkin_block"
+  },
+  "container": {
+    "count": 1,
+    "id": "minecraft:pumpkin"
+  },
+  "experience": 0.5,
+  "cookingtime": 400
+}

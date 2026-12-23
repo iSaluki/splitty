@@ -1,0 +1,14 @@
+{
+  "type": "farmersdelight:cooking",
+  "ingredients": [
+    "#c:seeds/corn",
+    "minecraft:sugar"
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "count": 1,
+    "id": "corndelight:caramel_popcorn"
+  },
+  "experience": 0.35,
+  "cookingtime": 200
+}

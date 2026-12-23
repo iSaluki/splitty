@@ -1,0 +1,17 @@
+{
+  "values": [
+    {
+      "id": "#c:foods/cooked_chicken",
+      "required": false
+    },
+    {
+      "id": "#c:foods/cooked_beef",
+      "required": false
+    },
+    {
+      "id": "#c:foods/cooked_pork",
+      "required": false
+    },
+    "minecraft:brown_mushroom"
+  ]
+}

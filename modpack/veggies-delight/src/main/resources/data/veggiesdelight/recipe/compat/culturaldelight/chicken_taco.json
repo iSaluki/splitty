@@ -1,0 +1,29 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "culturaldelights"
+      ]
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "culturaldelights:tortilla",
+    "#c:foods/cooked_chicken",
+    {
+      "fabric:type": "fabric:any",
+      "ingredients": [
+        "#c:crops/garlic",
+        "#c:crops/onion"
+      ]
+    },
+    "farmersdelight:tomato_sauce",
+    "veggiesdelight:smoked_bellpepper",
+    "culturaldelights:corn_cob"
+  ],
+  "result": {
+    "count": 1,
+    "id": "culturaldelights:chicken_taco"
+  }
+}

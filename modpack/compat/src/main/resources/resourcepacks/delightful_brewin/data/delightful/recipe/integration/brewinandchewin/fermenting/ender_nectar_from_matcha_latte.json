@@ -1,0 +1,50 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "delightful:enabled",
+      "value": "matcha_latte"
+    },
+    {
+      "condition": "delightful:enabled",
+      "value": "ender_nectar"
+    },
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "brewinandchewin"
+      ]
+    },
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:recipe_serializer",
+      "values": [
+        "brewinandchewin:keg_pouring"
+      ]
+    }
+  ],
+  "type": "brewinandchewin:fermenting",
+  "base_fluid": {
+    "amount": 1000,
+    "ingredient": {
+      "id": "delightful:matcha_latte"
+    },
+    "unit": "millibuckets"
+  },
+  "experience": 1.0,
+  "fermenting_time": 12000,
+  "ingredients": [
+    "minecraft:ender_eye",
+    "minecraft:ender_eye",
+    "#c:fruits",
+    [
+      "minecraft:warped_fungus",
+      "minecraft:warped_roots"
+    ]
+  ],
+  "result": {
+    "amount": 1000,
+    "id": "delightful:ender_nectar"
+  },
+  "temperature": 4,
+  "unit": "millibuckets"
+}

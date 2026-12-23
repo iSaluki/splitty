@@ -1,0 +1,77 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "veggiesdelight:stuffed_bellpeppers_block"
+        }
+      ],
+      "condition": {
+        "type": "minecraft:match_block",
+        "blocks": "veggiesdelight:stuffed_bellpeppers_block",
+        "state": {
+          "servings": "3"
+        }
+      }
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "veggiesdelight:stuffed_bellpepper"
+        }
+      ],
+      "modifier": {
+        "type": "minecraft:set_count",
+        "count": 2
+      },
+      "condition": {
+        "type": "minecraft:match_block",
+        "blocks": "veggiesdelight:stuffed_bellpeppers_block",
+        "state": {
+          "servings": "2"
+        }
+      }
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "veggiesdelight:stuffed_bellpepper"
+        }
+      ],
+      "condition": {
+        "type": "minecraft:match_block",
+        "blocks": "veggiesdelight:stuffed_bellpeppers_block",
+        "state": {
+          "servings": "1"
+        }
+      }
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:bowl"
+        }
+      ],
+      "condition": {
+        "type": "minecraft:inverted",
+        "term": {
+          "type": "minecraft:match_block",
+          "blocks": "veggiesdelight:stuffed_bellpeppers_block",
+          "state": {
+            "servings": "3"
+          }
+        }
+      }
+    }
+  ],
+  "random_sequence": "veggiesdelight:blocks/stuffed_bellpeppers_block"
+}

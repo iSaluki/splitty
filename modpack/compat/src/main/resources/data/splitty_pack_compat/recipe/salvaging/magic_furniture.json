@@ -1,0 +1,35 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    [
+      "biomesoplenty:magic_door",
+      "biomesoplenty:magic_trapdoor",
+      "biomesoplenty:magic_sign",
+      "biomesoplenty:magic_hanging_sign",
+      "biomesoplenty:magic_fence",
+      "biomesoplenty:magic_fence_gate",
+      "biomesoplenty:magic_pressure_plate",
+      "biomesoplenty:magic_button",
+      "biomesoplenty:magic_boat",
+      "splitty_pack_compat:magic_cabinet"
+    ]
+  ],
+  "result": [
+    {
+      "chance": 0.75,
+      "item": {
+        "id": "biomesoplenty:magic_planks"
+      }
+    }
+  ],
+  "tool": {
+    "fabric:type": "fabric:any",
+    "ingredients": [
+      {
+        "fabric:type": "farmersdelight:item_ability",
+        "action": "axe_dig"
+      },
+      "#minecraft:axes"
+    ]
+  }
+}

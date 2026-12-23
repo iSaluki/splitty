@@ -1,0 +1,22 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "culturaldelights"
+      ]
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "culturaldelights:corn_dough",
+    "culturaldelights:corn_dough",
+    "#c:crops/bellpepper",
+    "#c:crops/tomato",
+    "#c:crops/onion"
+  ],
+  "result": {
+    "count": 2,
+    "id": "culturaldelights:empanada"
+  }
+}

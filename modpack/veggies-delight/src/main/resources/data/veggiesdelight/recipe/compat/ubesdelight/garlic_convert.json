@@ -1,0 +1,18 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "ubesdelight"
+      ]
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "ubesdelight:garlic"
+  ],
+  "result": {
+    "id": "veggiesdelight:garlic",
+    "count": 1
+  }
+}

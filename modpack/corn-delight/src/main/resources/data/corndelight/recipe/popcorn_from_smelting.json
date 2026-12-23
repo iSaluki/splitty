@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "cookingtime": 200,
+  "experience": 0.5,
+  "ingredient": "#corndelight:popping_corn",
+  "result": {
+    "id": "corndelight:popcorn"
+  }
+}

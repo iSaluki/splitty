@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "corndelight",
+  "version": "${version}",
+  "name": "Corn Delight",
+  "description": "An a-maize-ing Farmer's Delight addon! Unofficial port of Corn Delight for Fabric to Minecraft 26.3.",
+  "authors": ["KreloX"],
+  "contributors": ["sz0999312", "yuriscat"],
+  "contact": {
+    "homepage": "https://modrinth.com/mod/corn-delight-fabric",
+    "sources": "https://github.com/isaluki/splitty",
+    "issues": "https://github.com/isaluki/splitty/issues"
+  },
+  "license": "MIT",
+  "icon": "assets/corndelight/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["krelox.corndelight.CornDelight"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*",
+    "farmersdelight": "*"
+  }
+}

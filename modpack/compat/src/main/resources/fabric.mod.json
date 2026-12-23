@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "splitty_pack_compat",
+  "version": "${version}",
+  "name": "Splitty Pack Compat",
+  "description": "Makes the Splitty modpack's mods work together: Biomes O' Plenty, Fish of Thieves, Fruitful Fun and Alex's Mobs with Farmer's Delight, and Delightful with Brewin' and Chewin'.",
+  "contact": {
+    "homepage": "https://github.com/isaluki/splitty",
+    "sources": "https://github.com/isaluki/splitty"
+  },
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["io.github.isaluki.splitty.packcompat.PackCompat"]
+  },
+  "mixins": ["splitty_pack_compat.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*",
+    "farmersdelight": "*",
+    "biomesoplenty": "*"
+  },
+  "suggests": {
+    "delightful": "*",
+    "brewinandchewin": "*",
+    "fishofthieves": "*",
+    "fruitfulfun": "*",
+    "alexsmobs": "*"
+  }
+}

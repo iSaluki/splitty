@@ -1,0 +1,100 @@
+{
+  "parent": "veggiesdelight:main/vd_turnip_master",
+  "display": {
+    "title": {
+      "translate": "veggiesdelight.advancement.vd_zucchini_master"
+    },
+    "description": {
+      "translate": "veggiesdelight.advancement.vd_zucchini_master.desc"
+    },
+    "icon": {
+      "id": "veggiesdelight:stuffed_zucchinis"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "A": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "veggiesdelight:coleslaw"
+            ]
+          }
+        ]
+      }
+    },
+    "B": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "veggiesdelight:stuffed_zucchini_boat"
+            ]
+          }
+        ]
+      }
+    },
+    "C": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "veggiesdelight:stuffed_zucchinis"
+            ]
+          }
+        ]
+      }
+    },
+    "D": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "veggiesdelight:zucchini_sandwich"
+            ]
+          }
+        ]
+      }
+    },
+    "E": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "veggiesdelight:zucchini_quiche"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "A"
+    ],
+    [
+      "B"
+    ],
+    [
+      "C"
+    ],
+    [
+      "D"
+    ],
+    [
+      "E"
+    ]
+  ],
+  "rewards": {
+    "experience": 300
+  }
+}

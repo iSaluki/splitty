@@ -13,13 +13,18 @@
 #      splitty-*.jar in the current folder, ~/Downloads or this repo's build/libs, or
 #      the latest GitHub release (via the gh CLI if you're logged in).
 #      Re-running updates the mods and settings; worlds and other files are kept.
+#      With --modpack it creates SplittyPack-P1 and SplittyPack-P2 instead, with the mods pinned
+#      in modpack/mods.json. Your existing Splitty instances aren't changed.
 #   3. Adds a "Splitty Split Screen" launcher (~/.local/bin/splitty-play and an app
 #      menu entry) that starts both players, with player 2 on an offline account.
 #
 # Usage: scripts/setup-fedora.sh [options]
+#   --modpack          Install the farming and food modpack (see modpack/README.md)
+#   --extras           With --modpack: also add Cultural, Ube's, More and Storage Delight
+#   --shaders          With --modpack: also add Iris (no shader pack, shaders stay off)
 #   --splitty-jar PATH Use this Splitty jar
 #   --p2-name NAME     Player 2's offline name (default: Player2)
-#   --memory MB        Max memory per game (default: 4096)
+#   --memory MB        Max memory per game (default: 4096, or 6144 with --modpack)
 #   --layout LAYOUT    top_bottom (default) or left_right
 #   --skip-system      Don't install packages or change Flatpak permissions
 #   -y, --yes          Don't ask for confirmation
@@ -32,9 +37,14 @@ MC_VERSION="26.3"
 SPLITTY_REPO="iSaluki/splitty"
 P1_ID="Splitty-P1"
 P2_ID="Splitty-P2"
+LAUNCHER_ID="splitty"
+LAUNCHER_NAME="Splitty Split Screen"
 
 P2_NAME="Player2"
-MEMORY_MB=4096
+MEMORY_MB=""
+MODPACK=0
+EXTRAS=0
+SHADERS=0
 LAYOUT="top_bottom"
 SKIP_SYSTEM=0
 ASSUME_YES=0
@@ -56,6 +66,9 @@ confirm() {
 
 while [ $# -gt 0 ]; do
 	case "$1" in
+		--modpack) MODPACK=1; shift ;;
+		--extras) EXTRAS=1; shift ;;
+		--shaders) SHADERS=1; shift ;;
 		--splitty-jar) SPLITTY_JAR="${2:?--splitty-jar needs a value}"; shift 2 ;;
 		--p2-name) P2_NAME="${2:?--p2-name needs a value}"; shift 2 ;;
 		--memory) MEMORY_MB="${2:?--memory needs a value}"; shift 2 ;;
@@ -66,6 +79,17 @@ while [ $# -gt 0 ]; do
 		*) die "unknown option: $1 (see --help)" ;;
 	esac
 done
+
+if [ "$MODPACK" -eq 1 ]; then
+	P1_ID="SplittyPack-P1"
+	P2_ID="SplittyPack-P2"
+	LAUNCHER_ID="splitty-pack"
+	LAUNCHER_NAME="Splitty Modpack"
+	: "${MEMORY_MB:=6144}"
+elif [ "$EXTRAS" -eq 1 ] || [ "$SHADERS" -eq 1 ]; then
+	die "--extras and --shaders need --modpack"
+fi
+: "${MEMORY_MB:=4096}"
 
 [[ "$P2_NAME" =~ ^[A-Za-z0-9_]{3,16}$ ]] || die "--p2-name must be 3-16 letters, digits or underscores"
 [[ "$MEMORY_MB" =~ ^[0-9]+$ && "$MEMORY_MB" -ge 1024 ]] || die "--memory must be a number of MB, at least 1024"
@@ -146,13 +170,14 @@ fi
 
 bold "Finding Splitty"
 
+ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 TMP_DIR="$(mktemp -d)"
 trap 'rm -rf "$TMP_DIR"' EXIT
 
 newest_jar() {
 	local dir newest=""
 	for dir in "$@"; do
-		for jar in "$dir"/splitty-*.jar; do
+		for jar in "$dir"/splitty-[0-9]*.jar; do
 			[ -f "$jar" ] || continue
 			[[ "$jar" == *-sources.jar ]] && continue
 			if [ -z "$newest" ] || [ "$jar" -nt "$newest" ]; then newest="$jar"; fi
@@ -164,11 +189,12 @@ newest_jar() {
 if [ -n "$SPLITTY_JAR" ]; then
 	[ -f "$SPLITTY_JAR" ] || die "no such file: $SPLITTY_JAR"
 else
-	SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-	SPLITTY_JAR="$(newest_jar "$PWD" "$HOME/Downloads" "$SCRIPT_DIR/../build/libs")"
+	# The modpack is tested with the Splitty it ships with, so that one wins.
+	[ "$MODPACK" -eq 1 ] && SPLITTY_JAR="$(newest_jar "$ROOT_DIR/jars")"
+	[ -n "$SPLITTY_JAR" ] || SPLITTY_JAR="$(newest_jar "$PWD" "$HOME/Downloads" "$ROOT_DIR/build/libs")"
 fi
 if [ -z "$SPLITTY_JAR" ] && command -v gh > /dev/null && gh auth status > /dev/null 2>&1; then
-	if gh release download --repo "$SPLITTY_REPO" --pattern 'splitty-*.jar' --dir "$TMP_DIR" > /dev/null 2>&1; then
+	if gh release download --repo "$SPLITTY_REPO" --pattern 'splitty-[0-9]*.jar' --dir "$TMP_DIR" > /dev/null 2>&1; then
 		SPLITTY_JAR="$(newest_jar "$TMP_DIR")"
 	fi
 fi
@@ -183,9 +209,10 @@ bold "Creating Prism instances"
 PRISM_DATA="$HOME/.var/app/$APP_ID/data/PrismLauncher"
 mkdir -p "$PRISM_DATA"
 
+export MODPACK EXTRAS SHADERS ROOT_DIR TMP_DIR
 export PRISM_DATA MC_VERSION SPLITTY_REPO P1_ID P2_ID MEMORY_MB LAYOUT SPLITTY_JAR
 python3 -I - << 'PYTHON'
-import hashlib, json, os, re, sys, urllib.error, urllib.parse, urllib.request
+import concurrent.futures, glob, hashlib, json, os, re, shutil, sys, urllib.error, urllib.parse, urllib.request, zipfile
 
 PRISM_DATA = os.environ["PRISM_DATA"]
 MC = os.environ["MC_VERSION"]
@@ -193,6 +220,7 @@ MEMORY = int(os.environ["MEMORY_MB"])
 LAYOUT = os.environ["LAYOUT"]
 UA = {"User-Agent": "splitty-setup (github.com/%s)" % os.environ["SPLITTY_REPO"]}
 MANAGED = ".splitty-managed"
+MODPACK = os.environ["MODPACK"] == "1"
 
 
 def get_json(url):
@@ -301,18 +329,138 @@ else:
     splitty = {"name": asset["name"], "url": asset["browser_download_url"], "sha512": None}
     print("  Splitty: %s (GitHub release %s)" % (asset["name"], release["tag_name"]))
 
-print("  Player 1 mods:")
-p1_mods = resolve(["fabric-api"]) + [splitty]
-print("  Player 2 mods:")
-# Resolved together so a dependency shared with Fabric API is only installed once.
-p2_mods = resolve(["fabric-api", "controlify"]) + [splitty]
-
 # --- Instances --------------------------------------------------------------
 
 instance_dir = ini_get(os.path.join(PRISM_DATA, "prismlauncher.cfg"), "InstanceDir") or "instances"
 if not os.path.isabs(instance_dir):
     instance_dir = os.path.join(PRISM_DATA, instance_dir)
 os.makedirs(instance_dir, exist_ok=True)
+
+
+# --- Modpack ----------------------------------------------------------------
+
+def sha512_of(data):
+    return hashlib.sha512(data).hexdigest()
+
+
+def find_curseforge_jar(mod):
+    """The file from any Prism instance or ~/Downloads (loose or inside a zip), else None."""
+    downloads = os.path.expanduser("~/Downloads")
+    for pattern in (os.path.join(glob.escape(instance_dir), "*", "*", "mods", "*.jar*"),
+                    os.path.join(glob.escape(instance_dir), "*", ".minecraft", "mods", "*.jar*"),
+                    os.path.join(glob.escape(downloads), "*.jar")):
+        for path in glob.glob(pattern):
+            if os.path.isfile(path) and os.path.getsize(path) == mod["size"]:
+                data = open(path, "rb").read()
+                if sha512_of(data) == mod["sha512"]:
+                    return data
+    for path in glob.glob(os.path.join(glob.escape(downloads), "*.zip")):
+        try:
+            with zipfile.ZipFile(path) as z:
+                for info in z.infolist():
+                    if info.file_size == mod["size"]:
+                        data = z.read(info)
+                        if sha512_of(data) == mod["sha512"]:
+                            return data
+        except (zipfile.BadZipFile, OSError, RuntimeError):
+            continue
+    return None
+
+
+def curseforge_file(mod):
+    # The authors don't allow third-party downloads, so these two come from the user.
+    data = find_curseforge_jar(mod)
+    while data is None:
+        print("\n  %s has to be downloaded by hand. Its author only allows downloads from CurseForge.\n"
+              "    1. Open %s\n"
+              "    2. Download %s to ~/Downloads" % (mod["name"], mod["page"], mod["file"]))
+        try:
+            with open("/dev/tty") as tty:
+                print("  Press Enter when it's there (Ctrl+C to cancel)... ", end="", flush=True)
+                if not tty.readline():
+                    raise OSError
+        except OSError:
+            sys.exit("Download it, then run this script again.")
+        data = find_curseforge_jar(mod)
+    print("    %s (found on this computer)" % mod["file"])
+    dest = os.path.join(CACHE, mod["file"])
+    with open(dest, "wb") as f:
+        f.write(data)
+    return {"name": mod["file"], "url": "file://" + dest, "sha512": mod["sha512"]}
+
+
+def bundled_file(prefix):
+    """A mod built from this repository: from the modpack zip or a local ./gradlew build."""
+    root = os.environ["ROOT_DIR"]
+    found = [p for pattern in ("jars", "modpack/*/build/libs")
+             for p in glob.glob(os.path.join(glob.escape(root), pattern, prefix + "-[0-9]*.jar"))
+             if not p.endswith("-sources.jar")]
+    if not found:
+        sys.exit("%s-*.jar is missing. Use splitty-modpack.zip from https://github.com/%s/releases,\n"
+                 "or run ./gradlew build in the repository first." % (prefix, os.environ["SPLITTY_REPO"]))
+    path = max(found, key=os.path.getmtime)
+    return {"name": os.path.basename(path), "url": "file://" + path, "sha512": None}
+
+
+def modpack_mods():
+    lock = json.load(open(os.path.join(os.environ["ROOT_DIR"], "modpack", "mods.json")))
+    if lock["minecraft"] != MC:
+        sys.exit("modpack/mods.json is for Minecraft %s, not %s" % (lock["minecraft"], MC))
+    groups = {"core"}
+    if os.environ["EXTRAS"] == "1":
+        groups.add("extras")
+    if os.environ["SHADERS"] == "1":
+        groups.add("shaders")
+    wanted = [m for m in lock["modrinth"] if m["group"] in groups | {"player2"}]
+    local = [bundled_file(p) for p in lock["bundled"] if p != "splitty"] + [splitty]
+    local += [curseforge_file(m) for m in lock["curseforge"]]
+
+    print("  Downloading %d mods from Modrinth" % len(wanted))
+    def fetch(mod):
+        dest = os.path.join(CACHE, mod["file"])
+        download(mod["url"], dest, mod["sha512"])
+        return mod["group"], {"name": mod["file"], "url": "file://" + dest, "sha512": mod["sha512"]}
+    with concurrent.futures.ThreadPoolExecutor(8) as pool:
+        fetched = list(pool.map(fetch, wanted))
+    shared = [f for group, f in fetched if group != "player2"] + local
+    return shared, shared + [f for group, f in fetched if group == "player2"]
+
+
+# Written only if the instance doesn't have the file yet.
+PACK_DEFAULTS = {
+    # Farmer's Delight already lists food effects; without this every meal shows them twice.
+    "config/fruitfulfun-client.yaml": "food:\n  statusEffectTooltip: false\n",
+    # Two games share one GPU. The first-run accessibility screen would keep player 2 from joining.
+    "options.txt": "renderDistance:10\nsimulationDistance:8\nonboardAccessibility:false\n",
+}
+
+
+def seed_modpack_instance(game, old_id):
+    """Start a new modpack instance with the options and controller setup of the plain Splitty one."""
+    for old in (os.path.join(instance_dir, old_id, d) for d in (".minecraft", "minecraft")):
+        for name in ("options.txt", os.path.join("config", "controlify")):
+            src, dest = os.path.join(old, name), os.path.join(game, name)
+            if os.path.isdir(src) and not os.path.exists(dest):
+                shutil.copytree(src, dest)
+            elif os.path.isfile(src) and not os.path.exists(dest):
+                shutil.copyfile(src, dest)
+    for name, text in PACK_DEFAULTS.items():
+        dest = os.path.join(game, name)
+        if not os.path.exists(dest):
+            with open(dest, "w") as f:
+                f.write(text)
+
+
+CACHE = os.path.join(os.environ["TMP_DIR"], "mods")
+os.makedirs(CACHE, exist_ok=True)
+if MODPACK:
+    p1_mods, p2_mods = modpack_mods()
+else:
+    print("  Player 1 mods:")
+    p1_mods = resolve(["fabric-api"]) + [splitty]
+    print("  Player 2 mods:")
+    # Resolved together so a dependency shared with Fabric API is only installed once.
+    p2_mods = resolve(["fabric-api", "controlify"]) + [splitty]
 
 components = [
     {"uid": "net.minecraft", "version": MC, "important": True},
@@ -323,7 +471,7 @@ if lwjgl:
     components.insert(0, {"uid": "org.lwjgl3", "version": lwjgl, "dependencyOnly": True})
 
 
-def setup_instance(inst_id, title, role, mods):
+def setup_instance(inst_id, title, role, mods, old_id):
     root = os.path.join(instance_dir, inst_id)
     fresh = not os.path.exists(root)
     os.makedirs(root, exist_ok=True)
@@ -338,7 +486,7 @@ def setup_instance(inst_id, title, role, mods):
     # Swap the jars we installed last time for the current ones; leave other mods alone.
     managed = os.path.join(mods_dir, MANAGED)
     if os.path.exists(managed):
-        for name in open(managed).read().split():
+        for name in open(managed).read().splitlines():
             path = os.path.join(mods_dir, os.path.basename(name))
             if os.path.isfile(path):
                 os.remove(path)
@@ -346,6 +494,9 @@ def setup_instance(inst_id, title, role, mods):
         download(mod["url"], os.path.join(mods_dir, mod["name"]), mod["sha512"])
     with open(managed, "w") as f:
         f.write("\n".join(m["name"] for m in mods) + "\n")
+
+    if MODPACK and fresh:
+        seed_modpack_instance(game, old_id)
 
     with open(os.path.join(root, "mmc-pack.json"), "w") as f:
         json.dump({"formatVersion": 1, "components": components}, f, indent=4)
@@ -380,8 +531,9 @@ def setup_instance(inst_id, title, role, mods):
     print("  %s %s -> %s" % ("Created" if fresh else "Updated", title, root))
 
 
-setup_instance(os.environ["P1_ID"], "Splitty P1 (keyboard)", "host", p1_mods)
-setup_instance(os.environ["P2_ID"], "Splitty P2 (controller)", "guest", p2_mods)
+name = "Splitty Modpack" if MODPACK else "Splitty"
+setup_instance(os.environ["P1_ID"], name + " P1 (keyboard)", "host", p1_mods, "Splitty-P1")
+setup_instance(os.environ["P2_ID"], name + " P2 (controller)", "guest", p2_mods, "Splitty-P2")
 
 # Let Prism download the Java version Minecraft 26.3 needs (Java 25) by itself.
 ini_set(os.path.join(PRISM_DATA, "prismlauncher.cfg"), {
@@ -397,7 +549,7 @@ PYTHON
 bold "Installing the Splitty launcher"
 
 BIN_DIR="$HOME/.local/bin"
-LAUNCHER="$BIN_DIR/splitty-play"
+LAUNCHER="$BIN_DIR/$LAUNCHER_ID-play"
 mkdir -p "$BIN_DIR" "$HOME/.local/share/applications"
 
 cat > "$LAUNCHER" << EOF
@@ -422,10 +574,10 @@ wait
 EOF
 chmod +x "$LAUNCHER"
 
-cat > "$HOME/.local/share/applications/splitty.desktop" << EOF
+cat > "$HOME/.local/share/applications/$LAUNCHER_ID.desktop" << EOF
 [Desktop Entry]
 Type=Application
-Name=Splitty Split Screen
+Name=$LAUNCHER_NAME
 Comment=Minecraft split screen: keyboard + controller
 Exec=$LAUNCHER
 Icon=$APP_ID
@@ -434,7 +586,7 @@ Terminal=false
 EOF
 command -v update-desktop-database > /dev/null && update-desktop-database "$HOME/.local/share/applications" > /dev/null 2>&1 || true
 info "Command: $LAUNCHER"
-info "App menu: Splitty Split Screen"
+info "App menu: $LAUNCHER_NAME"
 
 echo
 bold "Done!"
@@ -445,7 +597,7 @@ Before the first game:
      Prism needs it to allow Player 2's offline account.
   2. Plug in the controller.
 
-Then start "Splitty Split Screen" from the app menu (or run splitty-play).
+Then start "$LAUNCHER_NAME" from the app menu (or run $LAUNCHER_ID-play).
 In the top window (Player 1), open or create a single-player world. Player 2
 ($P2_NAME) joins automatically in the bottom window.
 
