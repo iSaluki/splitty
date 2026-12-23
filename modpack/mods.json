@@ -114,6 +114,14 @@
       "sha512": "644e9a4a518db04aa448f28d6403bceb8d652fd8f538bb9022676d0367057f90099355281f09dcf8e355fc9db1c924296984e1452256129e23617ae7c6620adc"
     },
     {
+      "project": "display-delight-fabric",
+      "name": "Display Delight Fabric",
+      "group": "core",
+      "file": "display-delight-1.8.5-mc26.3.jar",
+      "url": "https://cdn.modrinth.com/data/jK2xMxSG/versions/1NU2weOx/display-delight-1.8.5-mc26.3.jar",
+      "sha512": "839859b8df8fbb9b75293c448781b41af3ab98d4023f8d02098c08c5358b768e7a264d4b2086721de8883723cf53cfb071caae98c41b8c318a33f070f9536237"
+    },
+    {
       "project": "dungeons-and-taverns",
       "name": "Dungeons and Taverns",
       "group": "core",

@@ -55,7 +55,7 @@ Exact versions are pinned in [`mods.json`](mods.json).
 Also included:
 
 - **Food:** Cultural Delights, Ube's Delight, More Delight, Storage Delight, My Nether's Delight Refabricated,
-  Chef's Delight
+  Chef's Delight, Display Delight
 - **World and events:** Towns and Towers, Dungeons and Taverns, Enhanced Celestials 2
 - **Co-op:** Hardcore Revival
 - **Interface:** Roughly Enough Items, AppleSkin, Jade, Mod Menu, Mouse Tweaks
