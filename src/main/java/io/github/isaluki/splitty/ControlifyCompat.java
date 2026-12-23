@@ -18,7 +18,7 @@ public final class ControlifyCompat {
 			return;
 		}
 		try {
-			Object controlify = Class.forName("dev.isxander.controlify.Controlify").getMethod("instance").invoke(null);
+			Object controlify = findControlify().getMethod("instance").invoke(null);
 			Object config = controlify.getClass().getMethod("config").invoke(controlify);
 			Object settings = config.getClass().getMethod("getSettings").invoke(config);
 			Object global = settings.getClass().getMethod("globalSettings").invoke(settings);
@@ -33,6 +33,15 @@ public final class ControlifyCompat {
 		} catch (ReflectiveOperationException | RuntimeException | LinkageError e) {
 			disabled = true;
 			Splitty.LOGGER.warn("Could not enable Controlify's Out of Focus Input; turn it on in Controlify's settings", e);
+		}
+	}
+
+	/** Controlify 4 moved its internals from {@code controlify} to {@code controlify.impl}. */
+	private static Class<?> findControlify() throws ClassNotFoundException {
+		try {
+			return Class.forName("dev.isxander.controlify.impl.Controlify");
+		} catch (ClassNotFoundException e) {
+			return Class.forName("dev.isxander.controlify.Controlify");
 		}
 	}
 }
