@@ -22,7 +22,7 @@ import net.minecraft.world.level.block.state.BlockBehaviour;
 import vectorwing.farmersdelight.common.block.CabinetBlock;
 import vectorwing.farmersdelight.common.registry.ModBlockEntityTypes;
 
-/** Glue between the pack's mods. Everything but the cabinets is data; see modpack/README.md. */
+/** Glue between the pack's mods. Mostly data; see modpack/README.md. */
 public final class PackCompat implements ModInitializer {
 	public static final String MOD_ID = "splitty_pack_compat";
 

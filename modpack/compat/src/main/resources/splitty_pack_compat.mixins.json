@@ -3,6 +3,7 @@
   "package": "io.github.isaluki.splitty.packcompat.mixin",
   "compatibilityLevel": "JAVA_25",
   "mixins": ["PackRepositoryMixin"],
+  "client": ["SplashManagerMixin"],
   "injectors": {
     "defaultRequire": 1
   }

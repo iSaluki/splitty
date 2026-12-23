@@ -66,6 +66,14 @@
       "sha512": "ecea04cc5957dbe9b870f54918ad5a3d1df7c6286c815ea5589559cd39c1b170fbbc5549499515932a19da065634cac963d7f05d57a353be8b8ce97913cb5242"
     },
     {
+      "project": "cristel-lib",
+      "name": "Cristel Lib",
+      "group": "core",
+      "file": "cristellib-fabric-26.3-3.1.13.jar",
+      "url": "https://cdn.modrinth.com/data/cl223EMc/versions/rWxmPrGC/cristellib-fabric-26.3-3.1.13.jar",
+      "sha512": "96198dfc067ce7003cad9b211286e58e36efcaa29729af3c09c643d3e8bd8a54e5814eb8d88680a38caf9e6328a541151b6c6b1bd9ac117d9c7278d93d6de88c"
+    },
+    {
       "project": "entityculling",
       "name": "Entity Culling",
       "group": "core",
@@ -232,6 +240,14 @@
       "file": "TerraBlender-fabric-26.3-26.3.0.0.9.jar",
       "url": "https://cdn.modrinth.com/data/kkmrDlKT/versions/xirJYe1V/TerraBlender-fabric-26.3-26.3.0.0.9.jar",
       "sha512": "183f809fe992aaaaf4d84c594730b95b392338caf17b690debbb14434b23b46f5923cfcc5aecb81368ea06a299503a3738dcf942b7f179abd000f1312cf2cbdb"
+    },
+    {
+      "project": "towns-and-towers",
+      "name": "Towns and Towers",
+      "group": "core",
+      "file": "t_and_t-fabric-neoforge-1.13.13.jar",
+      "url": "https://cdn.modrinth.com/data/DjLobEOy/versions/vHZIKy6e/t_and_t-fabric-neoforge-1.13.13.jar",
+      "sha512": "bd0469d23a80d1bbbb0a3696b3c1a62f90cc5ad16e4cc58fe9e0e08e7453c3015ff7619b1d429106a034279b46fe909a0962b6dc9e970920f717fc518d9e292d"
     },
     {
       "project": "yacl",

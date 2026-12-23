@@ -41,7 +41,7 @@ Exact versions are pinned in [`mods.json`](mods.json).
 | Aquaculture 2, Aquaculture Delight | Fish of Thieves and `compat/`. The originals are All Rights Reserved, so they can't be ported. |
 | Fruits Delight | Fruitful Fun, and the berries and grapes in Hearth and Harvest. The original has about 150 classes and needs a library that isn't on Fabric 26.3. |
 
-Also included: Roughly Enough Items, AppleSkin, Jade, Mod Menu, Mouse Tweaks, Sodium, Sodium Extra, Lithium,
+Also included: Towns and Towers, Roughly Enough Items, AppleSkin, Jade, Mod Menu, Mouse Tweaks, Sodium, Sodium Extra, Lithium,
 FerriteCore, EntityCulling and ImmediatelyFast. Player 2 also gets Controlify.
 
 ## What `compat/` does
@@ -57,6 +57,10 @@ FerriteCore, EntityCulling and ImmediatelyFast. Player 2 also gets Controlify.
   Boiled emu egg counts as cooked egg.
 - **Fruit.** Fruitful Fun, Fish of Thieves and Alex's Mobs fruit work in other mods' fruit recipes.
 - **Corn crates.** Each mod's crate only takes its own corn, so nine corn never has two possible results.
+
+- **Towns and Towers.** Keeps villages in Biomes O' Plenty's subtropics and tundra, which it would otherwise
+  remove.
+- **Title screen.** Replaces the yellow splash texts with the pack's own, in `SplashManagerMixin.java`.
 
 The mod licences apply to the mods. Veggies Delight is by mehdinoui and Corn Delight by KreloX and contributors,
 both MIT; see each folder's `LICENSE`.
