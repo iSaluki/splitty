@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#c:crops/cabbage",
+    "farmersdelight:tomato",
+    "veggiesdelight:cauliflower_floret",
+    "minecraft:bowl"
+  ],
+  "result": {
+    "id": "farmersdelight:mixed_salad",
+    "count": 1
+  }
+}

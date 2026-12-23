@@ -1,0 +1,39 @@
+{
+  "type": "farmersdelight:cooking",
+  "container": {
+    "count": 1,
+    "id": "minecraft:bowl"
+  },
+  "cookingtime": 400,
+  "experience": 2.0,
+  "ingredients": [
+    "#c:foods/dough",
+    "#c:foods/dough",
+    "farmersdelight:tomato_sauce",
+    "#c:drinks/milk",
+    {
+      "fabric:type": "fabric:any",
+      "ingredients": [
+        "#c:foods/raw_bacon",
+        "#c:foods/raw_beef",
+        "#c:foods/raw_chicken",
+        "#c:foods/raw_mutton",
+        "#c:foods/raw_pork"
+      ]
+    },
+    {
+      "fabric:type": "fabric:any",
+      "ingredients": [
+        "#c:crops/bellpepper",
+        "#c:crops/carrot",
+        "#c:crops/onion",
+        "#c:crops/zucchini"
+      ]
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "count": 1,
+    "id": "veggiesdelight:lasagna_pan"
+  }
+}

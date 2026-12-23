@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "fishofthieves:banana",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:banana",
+      "required": false
+    }
+  ]
+}

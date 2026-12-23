@@ -1,0 +1,35 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    [
+      "biomesoplenty:hellbark_door",
+      "biomesoplenty:hellbark_trapdoor",
+      "biomesoplenty:hellbark_sign",
+      "biomesoplenty:hellbark_hanging_sign",
+      "biomesoplenty:hellbark_fence",
+      "biomesoplenty:hellbark_fence_gate",
+      "biomesoplenty:hellbark_pressure_plate",
+      "biomesoplenty:hellbark_button",
+      "biomesoplenty:hellbark_boat",
+      "splitty_pack_compat:hellbark_cabinet"
+    ]
+  ],
+  "result": [
+    {
+      "chance": 0.75,
+      "item": {
+        "id": "biomesoplenty:hellbark_planks"
+      }
+    }
+  ],
+  "tool": {
+    "fabric:type": "fabric:any",
+    "ingredients": [
+      {
+        "fabric:type": "farmersdelight:item_ability",
+        "action": "axe_dig"
+      },
+      "#minecraft:axes"
+    ]
+  }
+}

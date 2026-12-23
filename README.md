@@ -60,6 +60,18 @@ kept.
 After it finishes, open Prism once and sign in with your Microsoft account. Then start
 **Splitty Split Screen** from the app menu.
 
+### With the modpack
+
+`--modpack` installs a farming, food and animals pack built around Farmer's Delight and Biomes O' Plenty instead
+of a plain game. Download `splitty-modpack.zip` from the Releases page to `~/Downloads`, then:
+
+```sh
+unzip -o ~/Downloads/splitty-modpack.zip -d ~ && ~/splitty-modpack/scripts/setup-fedora.sh --modpack
+```
+
+It gets its own instances and a **Splitty Modpack** app menu entry. See [`modpack/README.md`](modpack/README.md)
+for the mod list, options and what was changed to make the mods work together.
+
 ## Manual setup in Prism Launcher
 
 1. **Create Player 1's instance.** Add Instance → Minecraft 26.3 → Fabric. Name it `Splitty P1`. Add
@@ -138,6 +150,8 @@ Each instance has its own `config/splitty.json`, which is created on first launc
 ```sh
 ./gradlew build   # needs JDK 25; the jar is written to build/libs/
 ```
+
+This also builds the modpack's own mods (`modpack/`) and `build/modpack/splitty-modpack.zip`.
 
 For development, `./gradlew runClient` starts Player 1 and `./gradlew runGuest` starts Player 2. Run them
 in two terminals.

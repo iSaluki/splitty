@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "veggiesdelight:roasted_zucchini",
+    {
+      "fabric:type": "fabric:any",
+      "ingredients": [
+        "#c:foods/cooked_mutton",
+        "#c:foods/cooked_chicken",
+        "#c:foods/cooked_beef"
+      ]
+    },
+    "#c:drinks/milk"
+  ],
+  "result": {
+    "count": 1,
+    "id": "veggiesdelight:stuffed_zucchini_boat"
+  }
+}

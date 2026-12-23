@@ -1,0 +1,20 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    "corndelight:corn"
+  ],
+  "tool": "#c:tools/knife",
+  "result": [
+    {
+      "item": {
+        "id": "corndelight:corn_seeds",
+        "count": 2
+      }
+    },
+    {
+      "item": {
+        "id": "farmersdelight:straw"
+      }
+    }
+  ]
+}

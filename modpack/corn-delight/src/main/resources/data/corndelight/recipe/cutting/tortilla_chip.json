@@ -1,0 +1,21 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    "corndelight:tortilla"
+  ],
+  "tool": "#c:tools/knife",
+  "result": [
+    {
+      "item": {
+        "id": "corndelight:tortilla_chip",
+        "count": 3
+      }
+    },
+    {
+      "item": {
+        "id": "corndelight:tortilla_chip"
+      },
+      "chance": 0.5
+    }
+  ]
+}

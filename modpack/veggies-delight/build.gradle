@@ -1,0 +1,13 @@
+plugins {
+	id 'net.fabricmc.fabric-loom'
+}
+
+base {
+	archivesName = 'veggiesdelight-fabric'
+}
+
+apply from: '../common.gradle'
+
+loom {
+	accessWidenerPath = file('src/main/resources/veggiesdelight.classtweaker')
+}

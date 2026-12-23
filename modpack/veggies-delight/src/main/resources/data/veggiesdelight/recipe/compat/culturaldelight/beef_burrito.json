@@ -1,0 +1,21 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "culturaldelights"
+      ]
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "culturaldelights:tortilla",
+    "#c:foods/cooked_beef",
+    "veggiesdelight:smoked_bellpepper",
+    "farmersdelight:cooked_rice"
+  ],
+  "result": {
+    "count": 1,
+    "id": "culturaldelights:beef_burrito"
+  }
+}

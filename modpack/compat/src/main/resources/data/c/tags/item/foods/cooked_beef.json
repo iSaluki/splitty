@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "alexsmobs:cooked_kangaroo_meat",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:cooked_moose_ribs",
+      "required": false
+    }
+  ]
+}

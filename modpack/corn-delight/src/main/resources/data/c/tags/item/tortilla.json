@@ -1,0 +1,9 @@
+{
+  "values": [
+    "corndelight:tortilla",
+    {
+      "id": "culturaldelights:tortilla",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "corndelight"
+      ]
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "corndelight:tortilla",
+    "#c:foods/leafy_green",
+    "veggiesdelight:smoked_bellpepper",
+    {
+      "fabric:type": "fabric:any",
+      "ingredients": [
+        "#c:foods/cooked_chicken",
+        "#c:foods/cooked_pork",
+        "#c:foods/cooked_beef",
+        "#c:foods/cooked_mutton"
+      ]
+    }
+  ],
+  "result": {
+    "id": "corndelight:taco"
+  }
+}

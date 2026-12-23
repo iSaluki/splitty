@@ -1,0 +1,16 @@
+{
+  "values": [
+    {
+      "id": "fishofthieves:pineapple",
+      "required": false
+    },
+    {
+      "id": "fishofthieves:crownless_pineapple",
+      "required": false
+    },
+    {
+      "id": "fishofthieves:half_pineapple",
+      "required": false
+    }
+  ]
+}

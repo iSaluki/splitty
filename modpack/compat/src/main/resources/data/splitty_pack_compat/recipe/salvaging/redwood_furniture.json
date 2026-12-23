@@ -1,0 +1,35 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    [
+      "biomesoplenty:redwood_door",
+      "biomesoplenty:redwood_trapdoor",
+      "biomesoplenty:redwood_sign",
+      "biomesoplenty:redwood_hanging_sign",
+      "biomesoplenty:redwood_fence",
+      "biomesoplenty:redwood_fence_gate",
+      "biomesoplenty:redwood_pressure_plate",
+      "biomesoplenty:redwood_button",
+      "biomesoplenty:redwood_boat",
+      "splitty_pack_compat:redwood_cabinet"
+    ]
+  ],
+  "result": [
+    {
+      "chance": 0.75,
+      "item": {
+        "id": "biomesoplenty:redwood_planks"
+      }
+    }
+  ],
+  "tool": {
+    "fabric:type": "fabric:any",
+    "ingredients": [
+      {
+        "fabric:type": "farmersdelight:item_ability",
+        "action": "axe_dig"
+      },
+      "#minecraft:axes"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "type": "farmersdelight:cooking",
+  "ingredients": [
+    "corndelight:tortilla_chip",
+    "corndelight:tortilla_chip",
+    "#corndelight:foods/tortilla_meats",
+    "#c:drinks/milk",
+    "farmersdelight:tomato_sauce"
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "count": 1,
+    "id": "corndelight:nachos_block"
+  },
+  "container": {
+    "count": 1,
+    "id": "minecraft:bowl"
+  },
+  "experience": 0.35,
+  "cookingtime": 200
+}

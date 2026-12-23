@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "alexsmobs:cooked_catfish",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:cooked_lobster_tail",
+      "required": false
+    }
+  ]
+}

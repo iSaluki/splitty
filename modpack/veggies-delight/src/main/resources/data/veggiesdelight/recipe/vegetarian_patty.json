@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "fabric:type": "fabric:any",
+      "ingredients": [
+        "#c:crops/cauliflower",
+        "#c:crops/potato",
+        "#c:crops/zucchini"
+      ]
+    },
+    "#c:crops/onion",
+    "#c:crops/grain"
+  ],
+  "result": {
+    "count": 1,
+    "id": "veggiesdelight:raw_vegetarian_patty"
+  }
+}

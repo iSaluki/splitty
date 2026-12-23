@@ -1,0 +1,115 @@
+{
+  "parent": "veggiesdelight:main/root",
+  "display": {
+    "title": {
+      "translate": "veggiesdelight.advancement.vd_bellpepper_master"
+    },
+    "description": {
+      "translate": "veggiesdelight.advancement.vd_bellpepper_master.desc"
+    },
+    "icon": {
+      "id": "veggiesdelight:shakshouka"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "A": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "veggiesdelight:cacciatore"
+            ]
+          }
+        ]
+      }
+    },
+    "B": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "veggiesdelight:chicken_fajitas_wrap"
+            ]
+          }
+        ]
+      }
+    },
+    "C": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "veggiesdelight:mhadjeb"
+            ]
+          }
+        ]
+      }
+    },
+    "D": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "veggiesdelight:shakshouka"
+            ]
+          }
+        ]
+      }
+    },
+    "E": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "veggiesdelight:stuffed_bellpeppers_block"
+            ]
+          }
+        ]
+      }
+    },
+    "F": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "veggiesdelight:vegan_pizza"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "A"
+    ],
+    [
+      "B"
+    ],
+    [
+      "C"
+    ],
+    [
+      "D"
+    ],
+    [
+      "E"
+    ],
+    [
+      "F"
+    ]
+  ],
+  "rewards": {
+    "experience": 300
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "corndelight:corn"
+  ],
+  "result": {
+    "count": 1,
+    "id": "corndelight:corn_seeds"
+  }
+}

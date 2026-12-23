@@ -1,0 +1,24 @@
+{
+	"schemaVersion": 1,
+	"id": "veggiesdelight",
+	"version": "${version}",
+	"name": "Veggies Delight",
+	"description": "A Farmer's Delight addon with bell peppers, broccoli, cauliflower, garlic, sweet potatoes, turnips and zucchinis. Unofficial Fabric port of version 1.9.3.",
+	"authors": ["mehdinoui"],
+	"contact": {
+		"homepage": "https://modrinth.com/mod/veggies-delight"
+	},
+	"license": "MIT",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["net.mehdinoui.veggiesdelight.VeggiesDelight"]
+	},
+	"accessWidener": "veggiesdelight.classtweaker",
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*",
+		"farmersdelight": "*"
+	}
+}

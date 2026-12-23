@@ -1,0 +1,22 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "culturaldelights"
+      ]
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "#c:crops/tomato",
+    "#culturaldelights:avocados",
+    "culturaldelights:corn_cob",
+    "veggiesdelight:turnip",
+    "minecraft:bowl"
+  ],
+  "result": {
+    "count": 1,
+    "id": "culturaldelights:hearty_salad"
+  }
+}

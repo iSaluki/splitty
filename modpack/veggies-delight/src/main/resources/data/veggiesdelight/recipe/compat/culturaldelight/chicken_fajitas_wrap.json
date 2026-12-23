@@ -1,0 +1,22 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "culturaldelights"
+      ]
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "culturaldelights:tortilla",
+    "#c:crops/onion",
+    "#c:foods/cooked_chicken",
+    "veggiesdelight:smoked_bellpepper"
+  ],
+  "result": {
+    "count": 1,
+    "id": "veggiesdelight:chicken_fajitas_wrap"
+  }
+}

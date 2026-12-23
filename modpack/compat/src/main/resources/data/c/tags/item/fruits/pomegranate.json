@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "fruitfulfun:pomegranate",
+      "required": false
+    },
+    {
+      "id": "fishofthieves:pomegranate",
+      "required": false
+    }
+  ]
+}

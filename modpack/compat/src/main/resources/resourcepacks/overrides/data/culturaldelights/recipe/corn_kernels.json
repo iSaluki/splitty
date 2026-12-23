@@ -1,0 +1,18 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "culturaldelights"
+      ]
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "culturaldelights:corn_cob"
+  ],
+  "result": {
+    "id": "culturaldelights:corn_kernels",
+    "count": 1
+  }
+}

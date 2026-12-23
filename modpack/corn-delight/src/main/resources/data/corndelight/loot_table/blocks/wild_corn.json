@@ -1,0 +1,55 @@
+{
+  "type": "minecraft:block",
+  "modifier": {
+    "type": "minecraft:explosion_decay"
+  },
+  "pools": [
+    {
+      "condition": {
+        "type": "minecraft:all_of",
+        "terms": [
+          {
+            "type": "minecraft:inverted",
+            "term": {
+              "type": "farmersdelight:can_item_perform_ability",
+              "ability": "shears_harvest"
+            }
+          },
+          {
+            "type": "minecraft:random_chance",
+            "chance": 0.2
+          }
+        ]
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "corndelight:corn"
+        }
+      ],
+      "rolls": 1
+    },
+    {
+      "entries": [
+        {
+          "type": "minecraft:alternatives",
+          "children": [
+            {
+              "type": "minecraft:item",
+              "name": "corndelight:wild_corn",
+              "condition": {
+                "type": "farmersdelight:can_item_perform_ability",
+                "ability": "shears_harvest"
+              }
+            },
+            {
+              "type": "minecraft:item",
+              "name": "corndelight:corn_seeds"
+            }
+          ]
+        }
+      ],
+      "rolls": 1
+    }
+  ]
+}

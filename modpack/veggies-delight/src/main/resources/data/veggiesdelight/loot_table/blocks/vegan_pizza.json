@@ -1,0 +1,78 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "condition": {
+        "type": "minecraft:match_tool",
+        "predicate": {
+          "items": "#farmersdelight:tools/knives"
+        }
+      },
+      "entries": [
+        {
+          "type": "minecraft:alternatives",
+          "children": [
+            {
+              "type": "minecraft:item",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "veggiesdelight:vegan_pizza",
+                "state": {
+                  "bites": "0"
+                }
+              },
+              "name": "veggiesdelight:vegan_pizza_slice",
+              "modifier": {
+                "type": "minecraft:set_count",
+                "count": 4
+              }
+            },
+            {
+              "type": "minecraft:item",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "veggiesdelight:vegan_pizza",
+                "state": {
+                  "bites": "1"
+                }
+              },
+              "name": "veggiesdelight:vegan_pizza_slice",
+              "modifier": {
+                "type": "minecraft:set_count",
+                "count": 3
+              }
+            },
+            {
+              "type": "minecraft:item",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "veggiesdelight:vegan_pizza",
+                "state": {
+                  "bites": "2"
+                }
+              },
+              "name": "veggiesdelight:vegan_pizza_slice",
+              "modifier": {
+                "type": "minecraft:set_count",
+                "count": 2
+              }
+            },
+            {
+              "type": "minecraft:item",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "veggiesdelight:vegan_pizza",
+                "state": {
+                  "bites": "3"
+                }
+              },
+              "name": "veggiesdelight:vegan_pizza_slice"
+            }
+          ]
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "veggiesdelight:blocks/vegan_pizza"
+}

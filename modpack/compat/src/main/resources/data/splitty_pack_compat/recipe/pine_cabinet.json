@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "fd_cabinet",
+  "key": {
+    "D": "biomesoplenty:pine_trapdoor",
+    "_": "biomesoplenty:pine_slab"
+  },
+  "pattern": [
+    "___",
+    "D D",
+    "___"
+  ],
+  "result": {
+    "id": "splitty_pack_compat:pine_cabinet"
+  }
+}

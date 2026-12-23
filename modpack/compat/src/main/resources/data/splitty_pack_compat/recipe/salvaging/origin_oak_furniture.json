@@ -1,0 +1,35 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    [
+      "biomesoplenty:origin_oak_door",
+      "biomesoplenty:origin_oak_trapdoor",
+      "biomesoplenty:origin_oak_sign",
+      "biomesoplenty:origin_oak_hanging_sign",
+      "biomesoplenty:origin_oak_fence",
+      "biomesoplenty:origin_oak_fence_gate",
+      "biomesoplenty:origin_oak_pressure_plate",
+      "biomesoplenty:origin_oak_button",
+      "biomesoplenty:origin_oak_boat",
+      "splitty_pack_compat:origin_oak_cabinet"
+    ]
+  ],
+  "result": [
+    {
+      "chance": 0.75,
+      "item": {
+        "id": "biomesoplenty:origin_oak_planks"
+      }
+    }
+  ],
+  "tool": {
+    "fabric:type": "fabric:any",
+    "ingredients": [
+      {
+        "fabric:type": "farmersdelight:item_ability",
+        "action": "axe_dig"
+      },
+      "#minecraft:axes"
+    ]
+  }
+}

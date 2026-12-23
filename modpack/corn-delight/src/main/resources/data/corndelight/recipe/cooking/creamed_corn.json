@@ -1,0 +1,15 @@
+{
+  "type": "farmersdelight:cooking",
+  "ingredients": [
+    "#c:seeds/corn",
+    "#c:seeds/corn",
+    "#c:drinks/milk"
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "count": 1,
+    "id": "corndelight:creamed_corn"
+  },
+  "experience": 0.35,
+  "cookingtime": 200
+}

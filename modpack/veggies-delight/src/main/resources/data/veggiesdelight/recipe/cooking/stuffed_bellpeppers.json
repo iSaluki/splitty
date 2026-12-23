@@ -1,0 +1,27 @@
+{
+  "type": "farmersdelight:cooking",
+  "container": {
+    "count": 1,
+    "id": "minecraft:bowl"
+  },
+  "experience": 1.0,
+  "ingredients": [
+    "veggiesdelight:bellpepper",
+    "veggiesdelight:bellpepper",
+    "veggiesdelight:bellpepper",
+    "#c:crops/tomato",
+    {
+      "fabric:type": "fabric:any",
+      "ingredients": [
+        "#c:foods/raw_beef",
+        "#c:foods/raw_chicken",
+        "#c:foods/raw_mutton"
+      ]
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "count": 1,
+    "id": "veggiesdelight:stuffed_bellpeppers_block"
+  }
+}

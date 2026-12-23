@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:block",
+  "modifier": {
+    "type": "minecraft:explosion_decay"
+  },
+  "pools": [
+    {
+      "entries": [
+        {
+          "type": "minecraft:alternatives",
+          "children": [
+            {
+              "type": "minecraft:item",
+              "name": "corndelight:popcorn_box",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "corndelight:popcorn_box",
+                "state": {
+                  "servings": "4"
+                }
+              }
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:paper"
+            }
+          ]
+        }
+      ],
+      "rolls": 1
+    }
+  ]
+}

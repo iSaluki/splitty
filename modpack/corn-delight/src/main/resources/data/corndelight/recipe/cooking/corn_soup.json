@@ -1,0 +1,16 @@
+{
+  "type": "farmersdelight:cooking",
+  "ingredients": [
+    "#c:crops/corn",
+    "#c:crops/cabbage",
+    "#corndelight:foods/corn_soup_fillings",
+    "#c:drinks/milk"
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "count": 1,
+    "id": "corndelight:corn_soup"
+  },
+  "experience": 0.35,
+  "cookingtime": 200
+}

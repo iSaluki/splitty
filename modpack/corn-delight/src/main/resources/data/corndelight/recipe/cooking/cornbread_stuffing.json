@@ -1,0 +1,16 @@
+{
+  "type": "farmersdelight:cooking",
+  "ingredients": [
+    "corndelight:cornbread",
+    "#c:foods/vegetable",
+    "minecraft:baked_potato",
+    "minecraft:sweet_berries"
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "count": 1,
+    "id": "corndelight:cornbread_stuffing"
+  },
+  "experience": 0.5,
+  "cookingtime": 200
+}

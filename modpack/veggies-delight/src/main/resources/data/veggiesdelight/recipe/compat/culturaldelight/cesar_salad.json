@@ -1,0 +1,23 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "culturaldelights"
+      ]
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#c:crops/cabbage",
+    "#c:foods/bread",
+    "#culturaldelights:avocados",
+    "minecraft:bowl",
+    "#c:crops/tomato"
+  ],
+  "result": {
+    "count": 1,
+    "id": "veggiesdelight:cesar_salad"
+  }
+}

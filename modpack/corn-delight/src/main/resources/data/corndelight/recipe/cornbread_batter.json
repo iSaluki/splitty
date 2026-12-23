@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#c:crops/corn",
+    "#c:crops/corn",
+    "#c:drinks/milk",
+    "#c:eggs"
+  ],
+  "result": {
+    "count": 3,
+    "id": "corndelight:cornbread_batter"
+  }
+}

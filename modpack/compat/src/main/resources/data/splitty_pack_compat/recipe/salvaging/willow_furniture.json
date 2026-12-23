@@ -1,0 +1,35 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    [
+      "biomesoplenty:willow_door",
+      "biomesoplenty:willow_trapdoor",
+      "biomesoplenty:willow_sign",
+      "biomesoplenty:willow_hanging_sign",
+      "biomesoplenty:willow_fence",
+      "biomesoplenty:willow_fence_gate",
+      "biomesoplenty:willow_pressure_plate",
+      "biomesoplenty:willow_button",
+      "biomesoplenty:willow_boat",
+      "splitty_pack_compat:willow_cabinet"
+    ]
+  ],
+  "result": [
+    {
+      "chance": 0.75,
+      "item": {
+        "id": "biomesoplenty:willow_planks"
+      }
+    }
+  ],
+  "tool": {
+    "fabric:type": "fabric:any",
+    "ingredients": [
+      {
+        "fabric:type": "farmersdelight:item_ability",
+        "action": "axe_dig"
+      },
+      "#minecraft:axes"
+    ]
+  }
+}

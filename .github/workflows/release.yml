@@ -44,7 +44,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           TAG: ${{ steps.version.outputs.tag }}
         run: |
-          gh release create "$TAG" build/libs/splitty-*.jar \
+          gh release create "$TAG" build/libs/splitty-*.jar build/modpack/splitty-modpack.zip \
             --target "$GITHUB_SHA" \
             --title "Splitty ${TAG#v} for Minecraft 26.3" \
-            --notes "Fabric mod for local split screen: one player on keyboard and mouse, one on a controller via Controlify. Put the jar in both Prism instances (Fabric API required; Controlify only in Player 2's instance). See the README for setup."
+            --notes "Fabric mod for local split screen: one player on keyboard and mouse, one on a controller via Controlify. Put the jar in both Prism instances (Fabric API required; Controlify only in Player 2's instance). splitty-modpack.zip is the optional farming and food modpack with its setup script. See the README for setup."

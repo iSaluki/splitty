@@ -1,0 +1,36 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "culturaldelights"
+      ]
+    }
+  ],
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    "culturaldelights:corn_cob"
+  ],
+  "tool": "#c:tools/knife",
+  "result": [
+    {
+      "item": {
+        "count": 1,
+        "id": "culturaldelights:corn_kernels"
+      }
+    },
+    {
+      "item": {
+        "count": 1,
+        "id": "culturaldelights:corn_kernels"
+      },
+      "chance": 0.5
+    },
+    {
+      "item": {
+        "count": 1,
+        "id": "farmersdelight:straw"
+      }
+    }
+  ]
+}
