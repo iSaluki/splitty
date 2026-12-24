@@ -25,4 +25,6 @@ dependencies {
 	compileOnly "maven.modrinth:rei:${project.rei_version}"
 	compileOnly "maven.modrinth:architectury-api:${project.architectury_version}"
 	compileOnly "me.shedaniel.cloth:basic-math:0.6.1"
+	compileOnly "maven.modrinth:controlify:${project.controlify_version}"
+	compileOnly "maven.modrinth:cloth-config:${project.cloth_config_version}"
 }

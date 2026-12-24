@@ -1,0 +1,17 @@
+{
+  "defaults": {
+    "splitty_pack_compat:rei_scroll_up": ["controlify:axis/right_stick_up"],
+    "splitty_pack_compat:rei_scroll_down": ["controlify:axis/right_stick_down"],
+    "splitty_pack_compat:rei_list_previous": ["controlify:button/left_shoulder"],
+    "splitty_pack_compat:rei_list_next": ["controlify:button/right_shoulder"],
+    "splitty_pack_compat:rei_recipes": ["controlify:axis/right_trigger"],
+    "splitty_pack_compat:rei_usages": ["controlify:axis/left_trigger"],
+    "splitty_pack_compat:rei_favourite": ["controlify:button/north"],
+    "splitty_pack_compat:rei_search": ["controlify:button/start"],
+    "splitty_pack_compat:rei_tab_previous": ["controlify:button/left_shoulder"],
+    "splitty_pack_compat:rei_tab_next": ["controlify:button/right_shoulder"],
+    "splitty_pack_compat:rei_recipe_previous": ["controlify:axis/left_trigger"],
+    "splitty_pack_compat:rei_recipe_next": ["controlify:axis/right_trigger"],
+    "splitty_pack_compat:rei_back": ["controlify:button/east"]
+  }
+}

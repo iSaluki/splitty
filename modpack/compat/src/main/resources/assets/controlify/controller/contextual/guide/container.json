@@ -1,0 +1,74 @@
+{
+  "rules": [
+    {
+      "for": "controlify:vmouse_lclick",
+      "where": "left",
+      "if": "splitty_pack_compat:over_entry",
+      "then": {
+        "translate": "splitty_pack_compat.guide.rei.recipes"
+      }
+    },
+    {
+      "for": "controlify:vmouse_rclick",
+      "where": "left",
+      "if": "splitty_pack_compat:over_entry",
+      "then": {
+        "translate": "splitty_pack_compat.guide.rei.usages"
+      }
+    },
+    {
+      "for": "splitty_pack_compat:rei_favourite",
+      "where": "left",
+      "if": "splitty_pack_compat:over_entry",
+      "then": {
+        "translate": "splitty_pack_compat.guide.rei.favourite"
+      }
+    },
+    {
+      "for": "splitty_pack_compat:rei_recipes",
+      "where": "left",
+      "if": {
+        "all_of": [
+          "splitty_pack_compat:over_container_item"
+        ],
+        "none_of": [
+          "splitty_pack_compat:over_entry"
+        ]
+      },
+      "then": {
+        "translate": "splitty_pack_compat.guide.rei.recipes"
+      }
+    },
+    {
+      "for": "splitty_pack_compat:rei_usages",
+      "where": "left",
+      "if": {
+        "all_of": [
+          "splitty_pack_compat:over_container_item"
+        ],
+        "none_of": [
+          "splitty_pack_compat:over_entry"
+        ]
+      },
+      "then": {
+        "translate": "splitty_pack_compat.guide.rei.usages"
+      }
+    },
+    {
+      "for": "splitty_pack_compat:rei_list_next",
+      "where": "left",
+      "if": "splitty_pack_compat:over_list",
+      "then": {
+        "translate": "splitty_pack_compat.guide.rei.next_page"
+      }
+    },
+    {
+      "for": "splitty_pack_compat:rei_search",
+      "where": "left",
+      "if": "splitty_pack_compat:shown",
+      "then": {
+        "translate": "splitty_pack_compat.guide.rei.search"
+      }
+    }
+  ]
+}

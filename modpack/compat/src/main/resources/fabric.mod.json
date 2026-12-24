@@ -3,7 +3,7 @@
   "id": "splitty_pack_compat",
   "version": "${version}",
   "name": "Splitty Pack Compat",
-  "description": "Makes the Splitty modpack's mods work together: Biomes O' Plenty, Fish of Thieves, Fruitful Fun and Alex's Mobs with Farmer's Delight, and Delightful with Brewin' and Chewin'.",
+  "description": "Makes the Splitty modpack's mods work together: Biomes O' Plenty, Fish of Thieves, Fruitful Fun and Alex's Mobs with Farmer's Delight, and the Farmer's Delight add-ons with each other, Roughly Enough Items and controllers.",
   "contact": {
     "homepage": "https://github.com/isaluki/splitty",
     "sources": "https://github.com/isaluki/splitty"
@@ -13,7 +13,8 @@
   "entrypoints": {
     "main": ["io.github.isaluki.splitty.packcompat.PackCompat"],
     "rei_common": ["io.github.isaluki.splitty.packcompat.rei.PackReiCommonPlugin"],
-    "rei_client": ["io.github.isaluki.splitty.packcompat.rei.PackReiClientPlugin"]
+    "rei_client": ["io.github.isaluki.splitty.packcompat.rei.PackReiClientPlugin"],
+    "controlify": ["io.github.isaluki.splitty.packcompat.controller.ReiControllerSupport"]
   },
   "mixins": ["splitty_pack_compat.mixins.json"],
   "depends": {
@@ -29,6 +30,8 @@
     "brewinandchewin": "*",
     "fishofthieves": "*",
     "fruitfulfun": "*",
-    "alexsmobs": "*"
+    "alexsmobs": "*",
+    "roughlyenoughitems": "*",
+    "controlify": "*"
   }
 }

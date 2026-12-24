@@ -87,6 +87,18 @@ Also included:
   Counters, cotton bales, corn crates, syrup cookies and tacos no longer share a recipe with something else.
 - **Recipe lookup.** Kegs, casks, stomping, the vat, the oven and the baking mat have pages in Roughly Enough
   Items.
+- **Recipe lookup with a controller.** Over the item list, each push of the right stick turns one page, and holding it
+  repeats slowly. The default buttons are:
+
+  | Button | In an inventory | On a recipe screen |
+  |---|---|---|
+  | Right stick | Turn the item list's page, with the cursor over it | Turn the page of whatever the cursor is over |
+  | LB / RB | Previous or next page of the item list | Previous or next tab |
+  | RT / LT | Recipes or uses of the item under the cursor | Next or previous page |
+  | Y | Add or remove a favourite | Add or remove a favourite |
+  | Start | Search with the on-screen keyboard | Search with the on-screen keyboard |
+  | B | | Back |
+
 - **Loot.** Lychee, which Fruitful Fun needs, kept every mod's additions to vanilla loot from loading: straw from
   grass, ham from pigs, tentacles from squid and so on. They work again.
 - **Signs.** Placing Fruitful Fun's citrus and redlove signs on a wall or hanging them no longer fails.
@@ -94,6 +106,23 @@ Also included:
   remove.
 - **Homeostatic Seasons.** Snow doesn't cover crops or wild crops. The setup script also stops winter from freezing
   open water, which would dry out farms.
+- **Item list and recipes with a controller.** Roughly Enough Items turned a page every frame while Player 2 held
+  the right stick, and its recipe screen ignored the controller. Now each push turns one page and holding it
+  repeats at a steady rate. The buttons, which can be changed in Controlify's settings:
+
+  | Button | Over an item in the list | In a recipe screen |
+  |---|---|---|
+  | A / X | recipes / uses | the same, or click a button |
+  | Y | add or remove favourite | the same |
+  | Right stick | turn the list's pages | turn the recipes' pages |
+  | LB / RB | turn the list's pages | previous / next tab |
+  | LT / RT | uses / recipes (also over your own items) | previous / next page |
+  | B | close | back |
+  | Start | search with the on-screen keyboard | the same |
+  | D-pad | jump to the next item or button | the same |
+
+  With a recipe book open or in the creative inventory, LB and RB only turn the list's pages while the cursor is
+  over the list. LT and RT keep working the recipe book's tabs.
 - **Title screen.** Replaces the yellow splash texts with the pack's own, in `SplashManagerMixin.java`.
 
 The mod licences apply to the mods. Veggies Delight is by mehdinoui, Corn Delight by KreloX and contributors,
