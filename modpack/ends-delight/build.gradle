@@ -1,0 +1,9 @@
+plugins {
+	id 'net.fabricmc.fabric-loom'
+}
+
+base {
+	archivesName = 'ends_delight-fabric'
+}
+
+apply from: '../common.gradle'

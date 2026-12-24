@@ -1,0 +1,78 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "condition": {
+        "type": "minecraft:match_tool",
+        "predicate": {
+          "items": "#farmersdelight:tools/knives"
+        }
+      },
+      "entries": [
+        {
+          "type": "minecraft:alternatives",
+          "children": [
+            {
+              "type": "minecraft:item",
+              "name": "ends_delight:chorus_fruit_pie_slice",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "ends_delight:chorus_fruit_pie",
+                "state": {
+                  "bites": "0"
+                }
+              },
+              "modifier": {
+                "type": "minecraft:set_count",
+                "count": 4
+              }
+            },
+            {
+              "type": "minecraft:item",
+              "name": "ends_delight:chorus_fruit_pie_slice",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "ends_delight:chorus_fruit_pie",
+                "state": {
+                  "bites": "1"
+                }
+              },
+              "modifier": {
+                "type": "minecraft:set_count",
+                "count": 3
+              }
+            },
+            {
+              "type": "minecraft:item",
+              "name": "ends_delight:chorus_fruit_pie_slice",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "ends_delight:chorus_fruit_pie",
+                "state": {
+                  "bites": "2"
+                }
+              },
+              "modifier": {
+                "type": "minecraft:set_count",
+                "count": 2
+              }
+            },
+            {
+              "type": "minecraft:item",
+              "name": "ends_delight:chorus_fruit_pie_slice",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "ends_delight:chorus_fruit_pie",
+                "state": {
+                  "bites": "3"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "random_sequence": "ends_delight:blocks/chorus_fruit_pie"
+}

@@ -1,0 +1,26 @@
+{
+	"schemaVersion": 1,
+	"id": "ends_delight",
+	"version": "${version}",
+	"name": "End's Delight",
+	"description": "A Farmer's Delight addon with food from the End. Unofficial Fabric port of version 2.6.",
+	"authors": ["FoggyHillside"],
+	"contact": {
+		"homepage": "https://modrinth.com/mod/ends-delight"
+	},
+	"license": "MIT",
+	"icon": "assets/ends_delight/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["cn.foggyhillside.ends_delight.EndsDelight"],
+		"client": ["cn.foggyhillside.ends_delight.client.EndsDelightClient"]
+	},
+	"mixins": ["ends_delight.mixins.json"],
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*",
+		"farmersdelight": "*"
+	}
+}

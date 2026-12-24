@@ -1,0 +1,17 @@
+{
+  "type": "farmersdelight:cooking",
+  "ingredients": [
+    "#c:drinks/milk",
+    [
+      "minecraft:chorus_fruit",
+      "ends_delight:chorus_fruit_grain"
+    ],
+    "ends_delight:ender_pearl_grain"
+  ],
+  "recipe_book_tab": "drinks",
+  "result": {
+    "id": "ends_delight:bubble_tea"
+  },
+  "cookingtime": 200,
+  "experience": 1.0
+}

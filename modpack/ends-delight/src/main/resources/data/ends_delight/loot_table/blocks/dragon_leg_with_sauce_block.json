@@ -1,0 +1,76 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "ends_delight:dragon_leg_with_sauce_block"
+        }
+      ],
+      "condition": {
+        "type": "minecraft:match_block",
+        "blocks": "ends_delight:dragon_leg_with_sauce_block",
+        "state": {
+          "servings": "6",
+          "part": "head"
+        }
+      }
+    },
+    {
+      "rolls": 3,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:bone_meal"
+        }
+      ],
+      "condition": {
+        "type": "minecraft:inverted",
+        "term": {
+          "type": "minecraft:match_block",
+          "blocks": "ends_delight:dragon_leg_with_sauce_block",
+          "state": {
+            "servings": "6"
+          }
+        }
+      }
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:bowl"
+        }
+      ],
+      "condition": {
+        "type": "minecraft:all_of",
+        "terms": [
+          {
+            "type": "minecraft:inverted",
+            "term": {
+              "type": "minecraft:match_block",
+              "blocks": "ends_delight:dragon_leg_with_sauce_block",
+              "state": {
+                "servings": "6"
+              }
+            }
+          },
+          {
+            "type": "minecraft:inverted",
+            "term": {
+              "type": "minecraft:match_block",
+              "blocks": "ends_delight:dragon_leg_with_sauce_block",
+              "state": {
+                "part": "foot"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "random_sequence": "ends_delight:blocks/dragon_leg_with_sauce_block"
+}

@@ -1,0 +1,41 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "ends_delight:grilled_shulker_block"
+        }
+      ],
+      "condition": {
+        "type": "minecraft:match_block",
+        "blocks": "ends_delight:grilled_shulker_block",
+        "state": {
+          "servings": "4"
+        }
+      }
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:shulker_shell"
+        }
+      ],
+      "condition": {
+        "type": "minecraft:inverted",
+        "term": {
+          "type": "minecraft:match_block",
+          "blocks": "ends_delight:grilled_shulker_block",
+          "state": {
+            "servings": "4"
+          }
+        }
+      }
+    }
+  ],
+  "random_sequence": "ends_delight:blocks/grilled_shulker_block"
+}

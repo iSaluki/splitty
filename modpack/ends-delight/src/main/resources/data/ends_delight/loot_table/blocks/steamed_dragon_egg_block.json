@@ -1,0 +1,41 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "ends_delight:steamed_dragon_egg_block"
+        }
+      ],
+      "condition": {
+        "type": "minecraft:match_block",
+        "blocks": "ends_delight:steamed_dragon_egg_block",
+        "state": {
+          "servings": "4"
+        }
+      }
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "ends_delight:half_dragon_egg_shell"
+        }
+      ],
+      "condition": {
+        "type": "minecraft:inverted",
+        "term": {
+          "type": "minecraft:match_block",
+          "blocks": "ends_delight:steamed_dragon_egg_block",
+          "state": {
+            "servings": "4"
+          }
+        }
+      }
+    }
+  ],
+  "random_sequence": "ends_delight:blocks/steamed_dragon_egg_block"
+}
