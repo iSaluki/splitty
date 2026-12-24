@@ -1,0 +1,44 @@
+{
+  "type": "minecraft:entity",
+  "pools": [
+    {
+      "condition": {
+        "type": "minecraft:entity_properties",
+        "entity": "attacker",
+        "predicate": {
+          "equipment": {
+            "mainhand": {
+              "items": "#farmersdelight:tools/knives"
+            }
+          }
+        }
+      },
+      "entries": [
+        {
+          "type": "minecraft:alternatives",
+          "children": [
+            {
+              "type": "minecraft:item",
+              "condition": {
+                "type": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "flags": {
+                    "is_on_fire": true
+                  }
+                }
+              },
+              "name": "crabbersdelight:cooked_glow_squid_tentacles"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "crabbersdelight:raw_glow_squid_tentacles"
+            }
+          ]
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "crabbersdelight:inject/glow_squid"
+}

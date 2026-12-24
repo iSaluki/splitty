@@ -49,7 +49,7 @@ Exact versions are pinned in [`mods.json`](mods.json).
 | Brewin' and Chewin' | Brewin' and Chewin' (Fly) |
 | Veggies Delight | ported here: `veggies-delight/` |
 | Corn Delight | ported here: `corn-delight/` |
-| Crabber's Delight | ported here: `crabbers-delight/`, without its coconuts |
+| Crabber's Delight | ported here: `crabbers-delight/`, using Fish of Thieves' coconuts instead of its own palm |
 | End's Delight | ported here: `ends-delight/` |
 | Ocean's Delight | Ocean's Delight: Expanded |
 | Nearby Delight, Easter's Delight | Nearby Delight, Easter's Delight |
@@ -87,18 +87,6 @@ Also included:
   Counters, cotton bales, corn crates, syrup cookies and tacos no longer share a recipe with something else.
 - **Recipe lookup.** Kegs, casks, stomping, the vat, the oven and the baking mat have pages in Roughly Enough
   Items.
-- **Recipe lookup with a controller.** Over the item list, each push of the right stick turns one page, and holding it
-  repeats slowly. The default buttons are:
-
-  | Button | In an inventory | On a recipe screen |
-  |---|---|---|
-  | Right stick | Turn the item list's page, with the cursor over it | Turn the page of whatever the cursor is over |
-  | LB / RB | Previous or next page of the item list | Previous or next tab |
-  | RT / LT | Recipes or uses of the item under the cursor | Next or previous page |
-  | Y | Add or remove a favourite | Add or remove a favourite |
-  | Start | Search with the on-screen keyboard | Search with the on-screen keyboard |
-  | B | | Back |
-
 - **Loot.** Lychee, which Fruitful Fun needs, kept every mod's additions to vanilla loot from loading: straw from
   grass, ham from pigs, tentacles from squid and so on. They work again.
 - **Signs.** Placing Fruitful Fun's citrus and redlove signs on a wall or hanging them no longer fails.

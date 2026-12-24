@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "crabbersdelight:nautilus_shell_block"
+  ],
+  "result": {
+    "count": 9,
+    "id": "minecraft:nautilus_shell"
+  }
+}

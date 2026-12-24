@@ -1,0 +1,16 @@
+{
+  "type": "farmersdelight:cooking",
+  "experience": 2.0,
+  "ingredients": [
+    "crabbersdelight:crab",
+    "farmersdelight:wheat_dough",
+    "#c:drinks/milk",
+    "minecraft:egg",
+    "farmersdelight:onion"
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "count": 1,
+    "id": "crabbersdelight:crab_cakes"
+  }
+}

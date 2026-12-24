@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "crabbersdelight:nautilus_shell_block"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "crabbersdelight:blocks/nautilus_shell_block"
+}

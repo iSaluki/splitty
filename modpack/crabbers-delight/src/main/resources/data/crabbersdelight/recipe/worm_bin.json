@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "c": "minecraft:composter",
+    "i": "minecraft:copper_ingot",
+    "w": "crabbersdelight:wormy_dirt"
+  },
+  "pattern": [
+    "iwi",
+    "ici"
+  ],
+  "result": {
+    "count": 1,
+    "id": "crabbersdelight:worm_bin"
+  }
+}

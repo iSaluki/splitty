@@ -1,0 +1,17 @@
+{
+  "type": "farmersdelight:cooking",
+  "experience": 2.0,
+  "ingredients": [
+    "crabbersdelight:cooked_clam_meat",
+    "crabbersdelight:cooked_clawster",
+    "crabbersdelight:cooked_shrimp",
+    "minecraft:seagrass",
+    "minecraft:carrot",
+    "farmersdelight:onion"
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "count": 1,
+    "id": "crabbersdelight:clam_bake"
+  }
+}

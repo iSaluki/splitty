@@ -1,0 +1,15 @@
+{
+  "type": "farmersdelight:cooking",
+  "experience": 0.35,
+  "ingredients": [
+    "crabbersdelight:coconut_milk",
+    "crabbersdelight:coconut_halve",
+    "minecraft:sugar",
+    "minecraft:egg"
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "count": 1,
+    "id": "crabbersdelight:coconut_pudding"
+  }
+}

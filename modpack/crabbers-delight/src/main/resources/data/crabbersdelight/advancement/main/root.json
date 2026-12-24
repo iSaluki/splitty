@@ -1,0 +1,27 @@
+{
+  "criteria": {
+    "seeds": {
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "background": "minecraft:block/sand",
+    "description": {
+      "translate": "crabbersdelight.advancement.root.desc"
+    },
+    "icon": {
+      "id": "crabbersdelight:crab"
+    },
+    "show_toast": false,
+    "title": {
+      "translate": "crabbersdelight.advancement.root"
+    }
+  },
+  "requirements": [
+    [
+      "seeds"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

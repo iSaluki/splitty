@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "i": "minecraft:iron_nugget",
+    "o": "minecraft:observer",
+    "r": "minecraft:redstone",
+    "t": "minecraft:tripwire_hook"
+  },
+  "pattern": [
+    " i ",
+    " I ",
+    "rot"
+  ],
+  "result": {
+    "count": 1,
+    "id": "crabbersdelight:automatic_lure"
+  }
+}

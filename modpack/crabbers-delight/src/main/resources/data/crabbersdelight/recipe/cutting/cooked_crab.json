@@ -1,0 +1,26 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:not",
+      "value": {
+        "condition": "fabric:all_mods_loaded",
+        "values": [
+          "delightful"
+        ]
+      }
+    }
+  ],
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    "crabbersdelight:cooked_crab"
+  ],
+  "result": [
+    {
+      "item": {
+        "count": 4,
+        "id": "crabbersdelight:crab_legs"
+      }
+    }
+  ],
+  "tool": "#c:tools/knife"
+}

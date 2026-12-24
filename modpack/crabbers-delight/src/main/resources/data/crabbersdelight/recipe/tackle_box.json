@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "c": "minecraft:chest",
+    "i": "minecraft:iron_ingot"
+  },
+  "pattern": [
+    "iii",
+    "ici"
+  ],
+  "result": {
+    "count": 1,
+    "id": "crabbersdelight:tackle_box"
+  }
+}

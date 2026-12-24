@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "n": "farmersdelight:safety_net",
+    "s": "minecraft:stick",
+    "w": "#minecraft:wooden_slabs"
+  },
+  "pattern": [
+    "nsn",
+    "s s",
+    "www"
+  ],
+  "result": {
+    "count": 1,
+    "id": "crabbersdelight:crab_trap"
+  }
+}

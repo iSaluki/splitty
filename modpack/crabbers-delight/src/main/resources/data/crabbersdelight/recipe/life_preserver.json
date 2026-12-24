@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "r": "farmersdelight:rope",
+    "w": "#minecraft:wool"
+  },
+  "pattern": [
+    "www",
+    "wrw",
+    "www"
+  ],
+  "result": {
+    "count": 1,
+    "id": "crabbersdelight:life_preserver"
+  }
+}

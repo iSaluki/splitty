@@ -1,0 +1,39 @@
+{
+  "parent": "crabbersdelight:main/root",
+  "criteria": {
+    "equip_coconut_helmet": {
+      "trigger": "minecraft:tick",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "equipment": {
+              "head": {
+                "items": "crabbersdelight:coconut_helmet"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "crabbersdelight.advancement.castaway_couture.desc"
+    },
+    "frame": "challenge",
+    "icon": {
+      "id": "crabbersdelight:coconut_helmet"
+    },
+    "title": {
+      "translate": "crabbersdelight.advancement.castaway_couture"
+    }
+  },
+  "requirements": [
+    [
+      "equip_coconut_helmet"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

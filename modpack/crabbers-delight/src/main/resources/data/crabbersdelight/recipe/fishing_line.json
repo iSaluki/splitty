@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "S": "minecraft:stick",
+    "s": "minecraft:string"
+  },
+  "pattern": [
+    "sss",
+    "sSs",
+    "sss"
+  ],
+  "result": {
+    "count": 1,
+    "id": "crabbersdelight:fishing_line"
+  }
+}

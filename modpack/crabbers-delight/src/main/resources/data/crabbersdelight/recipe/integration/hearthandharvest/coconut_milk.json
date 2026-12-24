@@ -1,0 +1,22 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "hearthandharvest"
+      ]
+    }
+  ],
+  "type": "hearthandharvest:stomping",
+  "ingredients": [
+    "fishofthieves:coconut"
+  ],
+  "result_fluid": {
+    "amount": 250,
+    "id": "crabbersdelight:coconut_milk"
+  },
+  "result_item": {
+    "count": 2,
+    "id": "crabbersdelight:coconut_halve"
+  }
+}

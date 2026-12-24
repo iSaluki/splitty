@@ -1,0 +1,31 @@
+plugins {
+	id 'net.fabricmc.fabric-loom'
+}
+
+base {
+	archivesName = 'crabbersdelight-fabric'
+}
+
+apply from: '../common.gradle'
+
+loom {
+	accessWidenerPath = file('src/main/resources/crabbersdelight.classtweaker')
+}
+
+repositories {
+	exclusiveContent {
+		forRepository {
+			maven {
+				name = 'Shedaniel'
+				url = 'https://maven.shedaniel.me'
+			}
+		}
+		filter { includeGroup 'me.shedaniel.cloth' }
+	}
+}
+
+dependencies {
+	compileOnly "maven.modrinth:rei:${project.rei_version}"
+	compileOnly "maven.modrinth:architectury-api:${project.architectury_version}"
+	compileOnly "me.shedaniel.cloth:basic-math:0.6.1"
+}

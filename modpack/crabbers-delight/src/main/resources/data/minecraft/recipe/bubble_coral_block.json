@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "c": "crabbersdelight:coral_fragments",
+    "d": "minecraft:magenta_dye"
+  },
+  "pattern": [
+    " c ",
+    "cdc",
+    " c "
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:bubble_coral_block"
+  }
+}

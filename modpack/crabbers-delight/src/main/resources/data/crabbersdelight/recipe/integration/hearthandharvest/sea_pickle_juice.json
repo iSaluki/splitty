@@ -1,0 +1,21 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "hearthandharvest"
+      ]
+    }
+  ],
+  "type": "hearthandharvest:stomping",
+  "ingredients": [
+    "minecraft:sea_pickle",
+    "minecraft:sea_pickle",
+    "minecraft:sea_pickle",
+    "minecraft:sea_pickle"
+  ],
+  "result_fluid": {
+    "amount": 500,
+    "id": "crabbersdelight:sea_pickle_juice"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "modifier": {
+            "type": "minecraft:explosion_decay"
+          },
+          "name": "crabbersdelight:sea_pickle_crate"
+        }
+      ]
+    }
+  ],
+  "random_sequence": "crabbersdelight:blocks/sea_pickle_crate"
+}

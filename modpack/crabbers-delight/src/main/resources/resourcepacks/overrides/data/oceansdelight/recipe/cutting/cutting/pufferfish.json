@@ -1,0 +1,35 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "oceansdelight"
+      ]
+    }
+  ],
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    "minecraft:pufferfish"
+  ],
+  "result": [
+    {
+      "item": {
+        "count": 1,
+        "id": "crabbersdelight:pufferfish_slice"
+      }
+    },
+    {
+      "item": {
+        "count": 3,
+        "id": "oceansdelight:fugu_slice"
+      }
+    },
+    {
+      "item": {
+        "count": 1,
+        "id": "crabbersdelight:fish_bones"
+      }
+    }
+  ],
+  "tool": "#c:tools/knife"
+}

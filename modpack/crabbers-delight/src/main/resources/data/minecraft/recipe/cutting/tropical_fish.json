@@ -1,0 +1,21 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    "minecraft:tropical_fish"
+  ],
+  "result": [
+    {
+      "item": {
+        "count": 2,
+        "id": "crabbersdelight:tropical_fish_slice"
+      }
+    },
+    {
+      "item": {
+        "count": 1,
+        "id": "crabbersdelight:fish_bones"
+      }
+    }
+  ],
+  "tool": "#c:tools/knife"
+}

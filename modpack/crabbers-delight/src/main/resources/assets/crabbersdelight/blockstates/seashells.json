@@ -1,0 +1,214 @@
+{
+  "variants": {
+    "facing=south,variant=0,waterlogged=true": {
+      "model": "crabbersdelight:block/seashell_0"
+    },
+    "facing=south,variant=0,waterlogged=false": {
+      "model": "crabbersdelight:block/seashell_0"
+    },
+    "facing=south,variant=1,waterlogged=true": {
+      "model": "crabbersdelight:block/seashell_1"
+    },
+    "facing=south,variant=1,waterlogged=false": {
+      "model": "crabbersdelight:block/seashell_1"
+    },
+    "facing=south,variant=2,waterlogged=true": {
+      "model": "crabbersdelight:block/seashell_2"
+    },
+    "facing=south,variant=2,waterlogged=false": {
+      "model": "crabbersdelight:block/seashell_2"
+    },
+    "facing=south,variant=3,waterlogged=true": {
+      "model": "crabbersdelight:block/seashell_3"
+    },
+    "facing=south,variant=3,waterlogged=false": {
+      "model": "crabbersdelight:block/seashell_3"
+    },
+    "facing=south,variant=4,waterlogged=true": {
+      "model": "crabbersdelight:block/seashell_4"
+    },
+    "facing=south,variant=4,waterlogged=false": {
+      "model": "crabbersdelight:block/seashell_4"
+    },
+    "facing=south,variant=5,waterlogged=true": {
+      "model": "crabbersdelight:block/seashell_5"
+    },
+    "facing=south,variant=5,waterlogged=false": {
+      "model": "crabbersdelight:block/seashell_5"
+    },
+    "facing=south,variant=6,waterlogged=true": {
+      "model": "crabbersdelight:block/seashell_6"
+    },
+    "facing=south,variant=6,waterlogged=false": {
+      "model": "crabbersdelight:block/seashell_6"
+    },
+    "facing=north,variant=0,waterlogged=true": {
+      "model": "crabbersdelight:block/seashell_0",
+      "y": 180
+    },
+    "facing=north,variant=0,waterlogged=false": {
+      "model": "crabbersdelight:block/seashell_0",
+      "y": 180
+    },
+    "facing=north,variant=1,waterlogged=true": {
+      "model": "crabbersdelight:block/seashell_1",
+      "y": 180
+    },
+    "facing=north,variant=1,waterlogged=false": {
+      "model": "crabbersdelight:block/seashell_1",
+      "y": 180
+    },
+    "facing=north,variant=2,waterlogged=true": {
+      "model": "crabbersdelight:block/seashell_2",
+      "y": 180
+    },
+    "facing=north,variant=2,waterlogged=false": {
+      "model": "crabbersdelight:block/seashell_2",
+      "y": 180
+    },
+    "facing=north,variant=3,waterlogged=true": {
+      "model": "crabbersdelight:block/seashell_3",
+      "y": 180
+    },
+    "facing=north,variant=3,waterlogged=false": {
+      "model": "crabbersdelight:block/seashell_3",
+      "y": 180
+    },
+    "facing=north,variant=4,waterlogged=true": {
+      "model": "crabbersdelight:block/seashell_4",
+      "y": 180
+    },
+    "facing=north,variant=4,waterlogged=false": {
+      "model": "crabbersdelight:block/seashell_4",
+      "y": 180
+    },
+    "facing=north,variant=5,waterlogged=true": {
+      "model": "crabbersdelight:block/seashell_5",
+      "y": 180
+    },
+    "facing=north,variant=5,waterlogged=false": {
+      "model": "crabbersdelight:block/seashell_5",
+      "y": 180
+    },
+    "facing=north,variant=6,waterlogged=true": {
+      "model": "crabbersdelight:block/seashell_6",
+      "y": 180
+    },
+    "facing=north,variant=6,waterlogged=false": {
+      "model": "crabbersdelight:block/seashell_6",
+      "y": 180
+    },
+    "facing=west,variant=0,waterlogged=true": {
+      "model": "crabbersdelight:block/seashell_0",
+      "y": 90
+    },
+    "facing=west,variant=0,waterlogged=false": {
+      "model": "crabbersdelight:block/seashell_0",
+      "y": 90
+    },
+    "facing=west,variant=1,waterlogged=true": {
+      "model": "crabbersdelight:block/seashell_1",
+      "y": 90
+    },
+    "facing=west,variant=1,waterlogged=false": {
+      "model": "crabbersdelight:block/seashell_1",
+      "y": 90
+    },
+    "facing=west,variant=2,waterlogged=true": {
+      "model": "crabbersdelight:block/seashell_2",
+      "y": 90
+    },
+    "facing=west,variant=2,waterlogged=false": {
+      "model": "crabbersdelight:block/seashell_2",
+      "y": 90
+    },
+    "facing=west,variant=3,waterlogged=true": {
+      "model": "crabbersdelight:block/seashell_3",
+      "y": 90
+    },
+    "facing=west,variant=3,waterlogged=false": {
+      "model": "crabbersdelight:block/seashell_3",
+      "y": 90
+    },
+    "facing=west,variant=4,waterlogged=true": {
+      "model": "crabbersdelight:block/seashell_4",
+      "y": 90
+    },
+    "facing=west,variant=4,waterlogged=false": {
+      "model": "crabbersdelight:block/seashell_4",
+      "y": 90
+    },
+    "facing=west,variant=5,waterlogged=true": {
+      "model": "crabbersdelight:block/seashell_5",
+      "y": 90
+    },
+    "facing=west,variant=5,waterlogged=false": {
+      "model": "crabbersdelight:block/seashell_5",
+      "y": 90
+    },
+    "facing=west,variant=6,waterlogged=true": {
+      "model": "crabbersdelight:block/seashell_6",
+      "y": 90
+    },
+    "facing=west,variant=6,waterlogged=false": {
+      "model": "crabbersdelight:block/seashell_6",
+      "y": 90
+    },
+    "facing=east,variant=0,waterlogged=true": {
+      "model": "crabbersdelight:block/seashell_0",
+      "y": 270
+    },
+    "facing=east,variant=0,waterlogged=false": {
+      "model": "crabbersdelight:block/seashell_0",
+      "y": 270
+    },
+    "facing=east,variant=1,waterlogged=true": {
+      "model": "crabbersdelight:block/seashell_1",
+      "y": 270
+    },
+    "facing=east,variant=1,waterlogged=false": {
+      "model": "crabbersdelight:block/seashell_1",
+      "y": 270
+    },
+    "facing=east,variant=2,waterlogged=true": {
+      "model": "crabbersdelight:block/seashell_2",
+      "y": 270
+    },
+    "facing=east,variant=2,waterlogged=false": {
+      "model": "crabbersdelight:block/seashell_2",
+      "y": 270
+    },
+    "facing=east,variant=3,waterlogged=true": {
+      "model": "crabbersdelight:block/seashell_3",
+      "y": 270
+    },
+    "facing=east,variant=3,waterlogged=false": {
+      "model": "crabbersdelight:block/seashell_3",
+      "y": 270
+    },
+    "facing=east,variant=4,waterlogged=true": {
+      "model": "crabbersdelight:block/seashell_4",
+      "y": 270
+    },
+    "facing=east,variant=4,waterlogged=false": {
+      "model": "crabbersdelight:block/seashell_4",
+      "y": 270
+    },
+    "facing=east,variant=5,waterlogged=true": {
+      "model": "crabbersdelight:block/seashell_5",
+      "y": 270
+    },
+    "facing=east,variant=5,waterlogged=false": {
+      "model": "crabbersdelight:block/seashell_5",
+      "y": 270
+    },
+    "facing=east,variant=6,waterlogged=true": {
+      "model": "crabbersdelight:block/seashell_6",
+      "y": 270
+    },
+    "facing=east,variant=6,waterlogged=false": {
+      "model": "crabbersdelight:block/seashell_6",
+      "y": 270
+    }
+  }
+}

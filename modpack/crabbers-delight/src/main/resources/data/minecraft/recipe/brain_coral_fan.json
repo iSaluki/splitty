@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "c": "crabbersdelight:coral_fragments",
+    "d": "minecraft:pink_dye"
+  },
+  "pattern": [
+    " c ",
+    " d ",
+    " c "
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:brain_coral_fan"
+  }
+}

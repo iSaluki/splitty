@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "crabbersdelight:clam_barrel"
+  ],
+  "result": {
+    "count": 9,
+    "id": "crabbersdelight:clam"
+  }
+}

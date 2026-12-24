@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "c": "crabbersdelight:coral_fragments",
+    "d": "minecraft:yellow_dye"
+  },
+  "pattern": [
+    " c ",
+    " d ",
+    " c "
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:horn_coral_fan"
+  }
+}

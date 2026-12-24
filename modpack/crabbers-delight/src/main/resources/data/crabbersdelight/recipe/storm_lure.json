@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "i": "minecraft:iron_nugget",
+    "l": "minecraft:lightning_rod"
+  },
+  "pattern": [
+    "  i",
+    "l i",
+    " i "
+  ],
+  "result": {
+    "count": 1,
+    "id": "crabbersdelight:storm_lure"
+  }
+}

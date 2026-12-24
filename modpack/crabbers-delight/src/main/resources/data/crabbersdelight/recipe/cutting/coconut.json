@@ -1,0 +1,15 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    "fishofthieves:coconut"
+  ],
+  "result": [
+    {
+      "item": {
+        "count": 2,
+        "id": "crabbersdelight:coconut_halve"
+      }
+    }
+  ],
+  "tool": "#c:tools/knife"
+}

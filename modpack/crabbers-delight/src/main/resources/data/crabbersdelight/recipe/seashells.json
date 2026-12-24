@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "crabbersdelight:coral_fragments",
+    "crabbersdelight:clam",
+    "minecraft:nautilus_shell"
+  ],
+  "result": {
+    "count": 8,
+    "id": "crabbersdelight:seashells"
+  }
+}
