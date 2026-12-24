@@ -43,16 +43,16 @@ class CrabTrapCategory implements DisplayCategory<CrabTrapDisplay> {
 	public List<Widget> setupDisplay(CrabTrapDisplay display, Rectangle bounds) {
 		List<Widget> widgets = new ArrayList<>();
 		widgets.add(Widgets.createRecipeBase(bounds));
-		int left = bounds.getCenterX() - (COLUMNS * 18 + 56) / 2;
+		int left = bounds.getCenterX() - (COLUMNS * 18 + 50) / 2;
 		int top = bounds.y + 6;
 		Slot bait = Widgets.createSlot(new Point(left, top + 9)).markInput();
 		if (!display.bait().isEmpty()) {
 			bait.entries(display.bait().getFirst());
 		}
 		widgets.add(bait);
-		widgets.add(Widgets.createArrow(new Point(left + 24, top + 8)));
+		widgets.add(Widgets.createArrow(new Point(left + 21, top + 8)));
 		for (int i = 0; i < COLUMNS * ROWS; i++) {
-			Slot slot = Widgets.createSlot(new Point(left + 57 + i % COLUMNS * 18, top + i / COLUMNS * 18)).markOutput();
+			Slot slot = Widgets.createSlot(new Point(left + 51 + i % COLUMNS * 18, top + i / COLUMNS * 18)).markOutput();
 			if (i < display.results().size()) {
 				slot.entries(display.results().get(i));
 			}

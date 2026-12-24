@@ -1,6 +1,7 @@
 {
   "textures": {
-    "0": "crabbersdelight:item/crab_claw_3d"
+    "0": "crabbersdelight:item/crab_claw_3d",
+    "particle": "crabbersdelight:item/crab_claw_3d"
   },
   "elements": [
     {

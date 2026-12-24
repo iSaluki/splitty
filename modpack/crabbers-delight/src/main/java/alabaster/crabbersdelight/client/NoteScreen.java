@@ -111,14 +111,20 @@ abstract class NoteScreen extends Screen {
 
 	private static class Edit extends NoteScreen {
 		private final Either<InteractionHand, BlockPos> target;
+		private final boolean signing;
 		private String text;
-		private String name = "";
-		private boolean signing;
+		private String name;
 
 		private Edit(Either<InteractionHand, BlockPos> target, String text) {
+			this(target, text, "", false);
+		}
+
+		private Edit(Either<InteractionHand, BlockPos> target, String text, String name, boolean signing) {
 			super(Component.translatable("gui.crabbersdelight.note.edit"));
 			this.target = target;
 			this.text = text;
+			this.name = name;
+			this.signing = signing;
 		}
 
 		@Override
@@ -157,9 +163,9 @@ abstract class NoteScreen extends Screen {
 			}
 		}
 
+		/** A new screen, as the clicked button would take the focus from a rebuilt one. */
 		private void setSigning(boolean signing) {
-			this.signing = signing;
-			rebuildWidgets();
+			minecraft.gui.setScreen(new Edit(target, text, name, signing));
 		}
 
 		private void save(Optional<String> title) {

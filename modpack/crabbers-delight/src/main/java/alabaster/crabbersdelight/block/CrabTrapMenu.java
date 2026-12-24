@@ -12,7 +12,7 @@ import net.minecraft.world.inventory.Slot;
 import net.minecraft.world.item.ItemStack;
 
 public class CrabTrapMenu extends StorageMenu {
-	private static final Identifier BAIT_ICON = CrabbersDelight.id("gui/bait_slot");
+	private static final Identifier BAIT_ICON = CrabbersDelight.id("container/slot/bait");
 
 	public CrabTrapMenu(int id, Inventory inventory) {
 		this(id, inventory, new SimpleContainer(CrabTrapBlockEntity.SIZE));
