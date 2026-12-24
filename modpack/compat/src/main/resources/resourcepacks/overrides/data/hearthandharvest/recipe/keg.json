@@ -1,0 +1,25 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:not",
+      "value": {
+        "condition": "fabric:true"
+      }
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": "minecraft:copper_ingot",
+    "P": "#minecraft:planks"
+  },
+  "pattern": [
+    "PCP",
+    "C C",
+    "PCP"
+  ],
+  "result": {
+    "count": 1,
+    "id": "hearthandharvest:keg"
+  }
+}

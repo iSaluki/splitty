@@ -1,0 +1,16 @@
+{
+  "values": [
+    {
+      "id": "corndelight:popcorn",
+      "required": false
+    },
+    {
+      "id": "culturaldelights:popcorn",
+      "required": false
+    },
+    {
+      "id": "hearthandharvest:popcorn",
+      "required": false
+    }
+  ]
+}

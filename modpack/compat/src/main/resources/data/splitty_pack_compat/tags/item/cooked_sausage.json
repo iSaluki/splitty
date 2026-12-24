@@ -1,0 +1,16 @@
+{
+  "values": [
+    {
+      "id": "culturaldelights:cooked_sausage",
+      "required": false
+    },
+    {
+      "id": "hearthandharvest:cooked_sausage",
+      "required": false
+    },
+    {
+      "id": "mynethersdelight:roasted_sausage",
+      "required": false
+    }
+  ]
+}

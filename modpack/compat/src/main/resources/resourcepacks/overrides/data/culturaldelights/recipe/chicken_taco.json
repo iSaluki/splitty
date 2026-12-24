@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "#c:tortilla",
+    "#c:foods/cooked_chicken",
+    "farmersdelight:tomato_sauce",
+    "culturaldelights:refried_beans",
+    "#c:crops/corn"
+  ],
+  "result": {
+    "id": "culturaldelights:chicken_taco",
+    "count": 1
+  }
+}

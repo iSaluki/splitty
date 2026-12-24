@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "minecraft:brick",
+    "i": "#c:ingots/iron"
+  },
+  "pattern": [
+    "BB",
+    "BB",
+    "ii"
+  ],
+  "result": {
+    "count": 1,
+    "id": "hearthandharvest:counter"
+  }
+}

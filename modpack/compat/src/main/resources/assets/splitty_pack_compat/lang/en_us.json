@@ -13,5 +13,19 @@
   "block.splitty_pack_compat.pine_cabinet": "Pine Cabinet",
   "block.splitty_pack_compat.redwood_cabinet": "Redwood Cabinet",
   "block.splitty_pack_compat.umbran_cabinet": "Umbran Cabinet",
-  "block.splitty_pack_compat.willow_cabinet": "Willow Cabinet"
+  "block.splitty_pack_compat.willow_cabinet": "Willow Cabinet",
+  "rei.splitty_pack_compat.keg": "Keg",
+  "rei.splitty_pack_compat.keg_pouring": "Pouring from a Keg",
+  "rei.splitty_pack_compat.cask": "Cask Aging",
+  "rei.splitty_pack_compat.stomping": "Stomping",
+  "rei.splitty_pack_compat.vat": "Vat",
+  "rei.splitty_pack_compat.oven": "Oven",
+  "rei.splitty_pack_compat.baking_mat": "Baking Mat",
+  "rei.splitty_pack_compat.temperature.1": "freezing keg",
+  "rei.splitty_pack_compat.temperature.2": "cold keg",
+  "rei.splitty_pack_compat.temperature.3": "normal keg temperature",
+  "rei.splitty_pack_compat.temperature.4": "warm keg",
+  "rei.splitty_pack_compat.temperature.5": "hot keg",
+  "rei.splitty_pack_compat.temperature.cold": "cold",
+  "rei.splitty_pack_compat.temperature.hot": "hot"
 }

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "#c:butter",
+    "R": "#c:fruits/raspberry",
+    "S": "minecraft:sugar",
+    "W": "#c:batter"
+  },
+  "pattern": [
+    " B ",
+    "RSR",
+    " W "
+  ],
+  "result": {
+    "count": 1,
+    "id": "hearthandharvest:raspberry_scone"
+  }
+}

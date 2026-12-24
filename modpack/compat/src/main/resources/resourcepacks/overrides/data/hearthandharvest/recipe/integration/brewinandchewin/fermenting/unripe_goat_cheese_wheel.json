@@ -1,0 +1,29 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "brewinandchewin"
+      ]
+    }
+  ],
+  "type": "brewinandchewin:fermenting",
+  "base_fluid": {
+    "amount": 1000,
+    "ingredient": {
+      "id": "hearthandharvest:goat_milk"
+    },
+    "unit": "millibuckets"
+  },
+  "category": "meals",
+  "experience": 1,
+  "ingredients": [
+    "#c:dusts/salt"
+  ],
+  "result": {
+    "count": 1,
+    "id": "hearthandharvest:unripe_goat_cheese_wheel"
+  },
+  "temperature": 4,
+  "unit": "millibuckets"
+}

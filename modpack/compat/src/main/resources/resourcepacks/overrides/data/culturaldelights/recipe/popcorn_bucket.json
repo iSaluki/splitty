@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:bucket",
+    "#splitty_pack_compat:popcorn",
+    "#splitty_pack_compat:popcorn",
+    "#splitty_pack_compat:popcorn",
+    "#splitty_pack_compat:popcorn",
+    "#splitty_pack_compat:popcorn",
+    "#splitty_pack_compat:popcorn",
+    "#c:butter"
+  ],
+  "result": {
+    "id": "culturaldelights:popcorn_bucket",
+    "count": 1
+  }
+}

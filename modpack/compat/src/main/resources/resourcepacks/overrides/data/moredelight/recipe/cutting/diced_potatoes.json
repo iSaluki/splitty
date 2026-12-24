@@ -1,0 +1,33 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "moredelight:diced_potatoes"
+      ]
+    }
+  ],
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    "rusticdelight:potato_slices"
+  ],
+  "tool": {
+    "fabric:type": "fabric:any",
+    "ingredients": [
+      {
+        "fabric:type": "farmersdelight:item_ability",
+        "action": "knife_dig"
+      },
+      "#farmersdelight:tools/knives"
+    ]
+  },
+  "result": [
+    {
+      "item": {
+        "id": "moredelight:diced_potatoes",
+        "count": 1
+      }
+    }
+  ]
+}

@@ -130,6 +130,14 @@
       "sha512": "50026030aad407fac8cb461d3bc334fd53fc938ead4d80d618fa71c8d020c91c66e77649dea2331e977831d0363e6a39cdb734b8d91060364528baf1ecfc9a0a"
     },
     {
+      "project": "easters-delight",
+      "name": "Easter's Delight",
+      "group": "core",
+      "file": "eastersdelight-fabric-26.3-1.3.1.jar",
+      "url": "https://cdn.modrinth.com/data/Eg1DyRej/versions/llCPGpxJ/eastersdelight-fabric-26.3-1.3.1.jar",
+      "sha512": "a5b50e92da4dd82b4c2f1f649900318242a44a2d8f6143036e8ceb874fbcf109d198469d6d1136a1798139fcbf880e033130c77787c6155ff5c0f3cbf48f3cca"
+    },
+    {
       "project": "enhanced-celestials-2-core",
       "name": "Enhanced Celestials 2: Core",
       "group": "core",
@@ -187,7 +195,7 @@
     },
     {
       "project": "fruitful-fun",
-      "name": "Fruitful Fun \ud83c\udf4a",
+      "name": "Fruitful Fun 🍊",
       "group": "core",
       "file": "FruitfulFun-mc26.3-Fabric-26.3.1.jar",
       "url": "https://cdn.modrinth.com/data/4bZDWNlG/versions/SWnJOQ4F/FruitfulFun-mc26.3-Fabric-26.3.1.jar",
@@ -219,7 +227,7 @@
     },
     {
       "project": "jade",
-      "name": "Jade \ud83d\udd0d",
+      "name": "Jade 🔍",
       "group": "core",
       "file": "Jade-mc26.3-Fabric-26.3.5.jar",
       "url": "https://cdn.modrinth.com/data/nvQzSEkH/versions/71CTWqdE/Jade-mc26.3-Fabric-26.3.5.jar",
@@ -227,7 +235,7 @@
     },
     {
       "project": "kiwi",
-      "name": "Kiwi \ud83e\udd5d",
+      "name": "Kiwi 🥝",
       "group": "core",
       "file": "Kiwi-mc26.3-Fabric-26.3.3.jar",
       "url": "https://cdn.modrinth.com/data/ufdDoWPd/versions/snxtNpZX/Kiwi-mc26.3-Fabric-26.3.3.jar",
@@ -288,6 +296,22 @@
       "file": "mynethersdelight-3.3.0-1.10.4-fabric+26.3.jar",
       "url": "https://cdn.modrinth.com/data/uIOfYdnw/versions/sBa1yoLe/mynethersdelight-3.3.0-1.10.4-fabric%2B26.3.jar",
       "sha512": "7024d203d8876fa40d16293dba0ce936f5efe7c3a536a7313ddd6b21992962da2ae666b1b8149bbc9c00d2fc374ce9f52626ceed7ad44c042a05534d107e46f0"
+    },
+    {
+      "project": "nearby-delight",
+      "name": "Nearby Delight",
+      "group": "core",
+      "file": "nearby-delight-1.6.1.jar",
+      "url": "https://cdn.modrinth.com/data/Slu3aax4/versions/VdpV0HGA/nearby-delight-1.6.1.jar",
+      "sha512": "d10b10fcebfa99adddf9d8b18e74895dba647ccffab711244d869199937792b2d59b83d6a6e13f639ed8d0f8c8df099a525c021ccc57498726a3a4888b683368"
+    },
+    {
+      "project": "oceans-delight-expanded",
+      "name": "Ocean's Delight: Expanded",
+      "group": "core",
+      "file": "oceansdelight-expanded-1.0.5+fabric.26.3.jar",
+      "url": "https://cdn.modrinth.com/data/PjhcLzfq/versions/CaQemzWA/oceansdelight-expanded-1.0.5%2Bfabric.26.3.jar",
+      "sha512": "44afbff26ad7a55870d11b12bd335b69a063ee89552e7a0e3d0075ef43c9944bd05e3eb2f128c4d46ed5dc42e9be602c94ad87ba3e3eecb4406eb22fcbcb4e22"
     },
     {
       "project": "placeholder-api",
@@ -414,6 +438,8 @@
     "splitty",
     "veggiesdelight-fabric",
     "corndelight-fabric",
+    "crabbersdelight-fabric",
+    "ends_delight-fabric",
     "pack-compat"
   ]
 }

@@ -1,0 +1,20 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    "#splitty_pack_compat:boiled_egg"
+  ],
+  "result": [
+    {
+      "item": {
+        "count": 2,
+        "id": "eastersdelight:egg_slice"
+      }
+    },
+    {
+      "item": {
+        "id": "minecraft:bone_meal"
+      }
+    }
+  ],
+  "tool": "#c:tools/knife"
+}

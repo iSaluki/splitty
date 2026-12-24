@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "eastersdelight:boiled_egg",
+      "required": false
+    },
+    {
+      "id": "mynethersdelight:boiled_egg",
+      "required": false
+    }
+  ]
+}

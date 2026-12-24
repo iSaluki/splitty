@@ -12,7 +12,7 @@ pluginManagement {
 rootProject.name = 'splitty'
 
 // Mods built for the modpack (see modpack/README.md).
-['veggies-delight', 'corn-delight', 'compat'].each {
+['veggies-delight', 'corn-delight', 'crabbers-delight', 'ends-delight', 'compat'].each {
 	include it
 	project(":$it").projectDir = file("modpack/$it")
 }

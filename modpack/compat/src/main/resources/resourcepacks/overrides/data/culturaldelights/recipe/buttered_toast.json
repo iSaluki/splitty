@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "#c:butter",
+    "#c:foods/bread"
+  ],
+  "result": {
+    "id": "culturaldelights:buttered_toast",
+    "count": 4
+  }
+}

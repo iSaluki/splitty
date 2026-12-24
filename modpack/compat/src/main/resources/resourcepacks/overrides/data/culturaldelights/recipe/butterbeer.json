@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "culturaldelights:beer",
+    "#c:butter",
+    "minecraft:sugar",
+    "minecraft:glass_bottle",
+    "culturaldelights:cinnamon"
+  ],
+  "result": {
+    "id": "culturaldelights:butterbeer",
+    "count": 1
+  }
+}

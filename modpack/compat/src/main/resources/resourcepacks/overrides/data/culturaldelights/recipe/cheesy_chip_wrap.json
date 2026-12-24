@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "#c:tortilla",
+    "#culturaldelights:cheese_wedges",
+    "culturaldelights:tortilla_chips",
+    "culturaldelights:tortilla_chips"
+  ],
+  "result": {
+    "id": "culturaldelights:cheesy_chip_wrap",
+    "count": 1
+  }
+}

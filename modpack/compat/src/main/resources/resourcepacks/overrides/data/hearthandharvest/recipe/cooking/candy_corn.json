@@ -1,0 +1,16 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 100,
+  "experience": 0.35,
+  "ingredients": [
+    "#splitty_pack_compat:corn_kernels",
+    "minecraft:orange_dye",
+    "hearthandharvest:syrup_bottle",
+    "minecraft:sugar"
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "count": 4,
+    "id": "hearthandharvest:candy_corn"
+  }
+}

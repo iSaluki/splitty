@@ -1,0 +1,20 @@
+{
+  "type": "farmersdelight:cooking",
+  "container": {
+    "count": 1,
+    "id": "minecraft:bowl"
+  },
+  "experience": 1.0,
+  "ingredients": [
+    "farmersdelight:raw_pasta",
+    "#c:dusts/salt",
+    "#c:drinks/milk",
+    "#c:butter",
+    "#c:foods/cheese"
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "count": 1,
+    "id": "hearthandharvest:macaroni_and_cheese"
+  }
+}

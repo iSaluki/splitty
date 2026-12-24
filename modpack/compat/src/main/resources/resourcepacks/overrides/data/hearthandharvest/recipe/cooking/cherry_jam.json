@@ -1,0 +1,22 @@
+{
+  "type": "farmersdelight:cooking",
+  "container": {
+    "count": 1,
+    "id": "hearthandharvest:jar"
+  },
+  "cookingtime": 400,
+  "experience": 1.0,
+  "ingredients": [
+    "#c:fruits/cherry",
+    "#c:fruits/cherry",
+    "#c:fruits/cherry",
+    "minecraft:sugar",
+    "minecraft:sugar",
+    "minecraft:sugar"
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "count": 1,
+    "id": "hearthandharvest:cherry_jam"
+  }
+}

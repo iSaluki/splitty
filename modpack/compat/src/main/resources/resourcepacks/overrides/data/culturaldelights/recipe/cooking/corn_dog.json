@@ -1,0 +1,18 @@
+{
+  "type": "farmersdelight:cooking",
+  "ingredients": [
+    "culturaldelights:corn_dough",
+    "#splitty_pack_compat:raw_sausage",
+    "#c:cooking_oil"
+  ],
+  "result": {
+    "id": "culturaldelights:corn_dog",
+    "count": 1
+  },
+  "container": {
+    "id": "minecraft:stick",
+    "count": 1
+  },
+  "experience": 0.2,
+  "cookingtime": 200
+}

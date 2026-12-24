@@ -7,3 +7,22 @@ base {
 }
 
 apply from: '../common.gradle'
+
+repositories {
+	exclusiveContent {
+		forRepository {
+			maven {
+				name = 'Shedaniel'
+				url = 'https://maven.shedaniel.me'
+			}
+		}
+		filter { includeGroup 'me.shedaniel.cloth' }
+	}
+}
+
+dependencies {
+	compileOnly "maven.modrinth:brewin-and-chewin-fly:${project.brewin_and_chewin_version}"
+	compileOnly "maven.modrinth:rei:${project.rei_version}"
+	compileOnly "maven.modrinth:architectury-api:${project.architectury_version}"
+	compileOnly "me.shedaniel.cloth:basic-math:0.6.1"
+}

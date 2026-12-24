@@ -11,7 +11,9 @@
   "license": "MIT",
   "environment": "*",
   "entrypoints": {
-    "main": ["io.github.isaluki.splitty.packcompat.PackCompat"]
+    "main": ["io.github.isaluki.splitty.packcompat.PackCompat"],
+    "rei_common": ["io.github.isaluki.splitty.packcompat.rei.PackReiCommonPlugin"],
+    "rei_client": ["io.github.isaluki.splitty.packcompat.rei.PackReiClientPlugin"]
   },
   "mixins": ["splitty_pack_compat.mixins.json"],
   "depends": {

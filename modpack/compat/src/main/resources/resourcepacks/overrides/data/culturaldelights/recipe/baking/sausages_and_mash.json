@@ -1,0 +1,17 @@
+{
+  "type": "culturaldelights:baking",
+  "cookingtime": 200,
+  "experience": 1,
+  "ingredients": [
+    "minecraft:bowl",
+    "#splitty_pack_compat:raw_sausage",
+    "#splitty_pack_compat:raw_sausage",
+    "#c:crops/potato",
+    "#c:crops/potato",
+    "culturaldelights:bean_pod"
+  ],
+  "result": {
+    "id": "culturaldelights:sausages_and_mash",
+    "count": 1
+  }
+}

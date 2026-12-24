@@ -1,0 +1,16 @@
+{
+  "type": "culturaldelights:baking",
+  "cookingtime": 200,
+  "experience": 1,
+  "ingredients": [
+    "culturaldelights:cinnamon",
+    "culturaldelights:cinnamon",
+    "culturaldelights:cinnamon",
+    "#c:butter",
+    "farmersdelight:pie_crust"
+  ],
+  "result": {
+    "id": "culturaldelights:butterscotch_cinnamon_pie",
+    "count": 1
+  }
+}

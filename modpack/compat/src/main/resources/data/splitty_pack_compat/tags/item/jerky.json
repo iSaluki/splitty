@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "brewinandchewin:jerky",
+      "required": false
+    },
+    {
+      "id": "hearthandharvest:jerky",
+      "required": false
+    }
+  ]
+}

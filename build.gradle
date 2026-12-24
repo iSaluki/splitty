@@ -74,7 +74,7 @@ tasks.register('modpackZip', Zip) {
 		}
 		into('jars') {
 			from(tasks.named('jar'))
-			['veggies-delight', 'corn-delight', 'compat'].each { name ->
+			['veggies-delight', 'corn-delight', 'crabbers-delight', 'ends-delight', 'compat'].each { name ->
 				from(provider { project(":$name").tasks.named('jar') })
 			}
 		}

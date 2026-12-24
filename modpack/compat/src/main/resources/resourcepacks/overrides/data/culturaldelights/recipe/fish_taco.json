@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "#c:tortilla",
+    "#c:foods/cooked_fish",
+    "#c:crops/tomato",
+    "#c:foods/leafy_green"
+  ],
+  "result": {
+    "id": "culturaldelights:fish_taco",
+    "count": 1
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "farmersdelight:cooking",
+  "experience": 0.35,
+  "ingredients": [
+    "minecraft:cod",
+    "minecraft:potato",
+    "#c:dusts/salt"
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "id": "oceansdelight:fish_and_chips"
+  }
+}

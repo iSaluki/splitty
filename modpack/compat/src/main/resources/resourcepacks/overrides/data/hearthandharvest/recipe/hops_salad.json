@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "hearthandharvest:hops",
+    "hearthandharvest:hops",
+    "#c:cooking_oil",
+    "#c:dusts/salt",
+    "minecraft:bowl"
+  ],
+  "result": {
+    "count": 1,
+    "id": "hearthandharvest:hops_salad"
+  }
+}

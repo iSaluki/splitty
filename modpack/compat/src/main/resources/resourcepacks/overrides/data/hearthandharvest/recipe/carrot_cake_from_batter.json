@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "#c:batter",
+    "C": "minecraft:carrot",
+    "E": "minecraft:egg",
+    "M": "#c:drinks/milk",
+    "S": "minecraft:sugar"
+  },
+  "pattern": [
+    "CMC",
+    "SES",
+    " B "
+  ],
+  "result": {
+    "count": 1,
+    "id": "hearthandharvest:carrot_cake"
+  }
+}

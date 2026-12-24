@@ -1,0 +1,33 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "hearthandharvest",
+        "brewinandchewin"
+      ]
+    }
+  ],
+  "type": "brewinandchewin:fermenting",
+  "category": "meals",
+  "base_fluid": {
+    "amount": 250,
+    "ingredient": {
+      "tag": "#c:water"
+    },
+    "unit": "millibuckets"
+  },
+  "unit": "millibuckets",
+  "ingredients": [
+    "minecraft:potato",
+    "minecraft:potato",
+    "#c:dusts/salt",
+    "hearthandharvest:jar"
+  ],
+  "result": {
+    "id": "hearthandharvest:pickled_potatoes",
+    "count": 1
+  },
+  "experience": 1.0,
+  "fermenting_time": 2400
+}

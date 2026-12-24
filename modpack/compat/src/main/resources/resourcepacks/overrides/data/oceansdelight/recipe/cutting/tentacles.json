@@ -1,0 +1,32 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:not",
+      "value": {
+        "condition": "fabric:true"
+      }
+    }
+  ],
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    "#c:raw_fishes/squid/tentacles"
+  ],
+  "result": [
+    {
+      "item": {
+        "id": "oceansdelight:cut_tentacles",
+        "count": 2
+      }
+    }
+  ],
+  "tool": {
+    "fabric:type": "fabric:any",
+    "ingredients": [
+      {
+        "fabric:type": "farmersdelight:item_ability",
+        "action": "knife_dig"
+      },
+      "#farmersdelight:tools/knives"
+    ]
+  }
+}

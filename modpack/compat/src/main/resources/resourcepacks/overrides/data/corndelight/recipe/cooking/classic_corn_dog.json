@@ -1,0 +1,15 @@
+{
+  "type": "farmersdelight:cooking",
+  "ingredients": [
+    "corndelight:cornbread_batter",
+    "#corndelight:foods/tortilla_meats",
+    "farmersdelight:tomato_sauce"
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "count": 1,
+    "id": "corndelight:classic_corn_dog"
+  },
+  "experience": 0.5,
+  "cookingtime": 200
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "#c:tortilla",
+    "#c:foods/cooked_beef",
+    "#culturaldelights:avocados",
+    "culturaldelights:refried_beans",
+    "farmersdelight:cooked_rice"
+  ],
+  "result": {
+    "id": "culturaldelights:beef_burrito",
+    "count": 1
+  }
+}

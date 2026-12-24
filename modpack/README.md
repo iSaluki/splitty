@@ -49,6 +49,10 @@ Exact versions are pinned in [`mods.json`](mods.json).
 | Brewin' and Chewin' | Brewin' and Chewin' (Fly) |
 | Veggies Delight | ported here: `veggies-delight/` |
 | Corn Delight | ported here: `corn-delight/` |
+| Crabber's Delight | ported here: `crabbers-delight/`, without its coconuts |
+| End's Delight | ported here: `ends-delight/` |
+| Ocean's Delight | Ocean's Delight: Expanded |
+| Nearby Delight, Easter's Delight | Nearby Delight, Easter's Delight |
 | Aquaculture 2, Aquaculture Delight | Fish of Thieves and `compat/`. The originals are All Rights Reserved, so they can't be ported. |
 | Fruits Delight | Fruitful Fun, and the berries and grapes in Hearth and Harvest. The original has about 150 classes and needs a library that isn't on Fabric 26.3. |
 
@@ -74,13 +78,23 @@ Also included:
 - **Alex's Mobs.** Catfish, flying fish, kangaroo meat and moose ribs can be cut, and count as fish or beef.
   Boiled emu egg counts as cooked egg.
 - **Fruit.** Fruitful Fun, Fish of Thieves and Alex's Mobs fruit work in other mods' fruit recipes.
-- **Corn crates.** Each mod's crate only takes its own corn, so nine corn never has two possible results.
-
+- **One keg.** Brewin' and Chewin's keg does everything Hearth and Harvest's did: wines, ciders, cheeses and
+  pickles. Hearth and Harvest's can't be crafted any more, but ones you've already placed keep working, and one in
+  your inventory can be crafted into the other.
+- **Same food from different mods.** Butter, batter, cooking oil, tortillas, sausages, cherries, corn kernels,
+  popcorn, salt, apple cider, jerky and boiled eggs work in each other's recipes.
+- **One result per recipe.** A potato cuts into Rustic Delight slices, and a slice into More Delight cubes.
+  Counters, cotton bales, corn crates, syrup cookies and tacos no longer share a recipe with something else.
+- **Recipe lookup.** Kegs, casks, stomping, the vat, the oven and the baking mat have pages in Roughly Enough
+  Items.
+- **Loot.** Lychee, which Fruitful Fun needs, kept every mod's additions to vanilla loot from loading: straw from
+  grass, ham from pigs, tentacles from squid and so on. They work again.
+- **Signs.** Placing Fruitful Fun's citrus and redlove signs on a wall or hanging them no longer fails.
 - **Towns and Towers.** Keeps villages in Biomes O' Plenty's subtropics and tundra, which it would otherwise
   remove.
 - **Homeostatic Seasons.** Snow doesn't cover crops or wild crops. The setup script also stops winter from freezing
   open water, which would dry out farms.
 - **Title screen.** Replaces the yellow splash texts with the pack's own, in `SplashManagerMixin.java`.
 
-The mod licences apply to the mods. Veggies Delight is by mehdinoui and Corn Delight by KreloX and contributors,
-both MIT; see each folder's `LICENSE`.
+The mod licences apply to the mods. Veggies Delight is by mehdinoui, Corn Delight by KreloX and contributors,
+Crabber's Delight by AlabasterLeking and End's Delight by FoggyHillside, all MIT; see each folder's `LICENSE`.

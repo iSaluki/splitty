@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#splitty_pack_compat:raw_sausage",
+    "minecraft:stick"
+  ],
+  "result": {
+    "count": 1,
+    "id": "hearthandharvest:raw_skewered_sausage"
+  }
+}

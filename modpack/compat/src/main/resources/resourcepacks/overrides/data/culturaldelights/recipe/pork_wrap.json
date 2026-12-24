@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "#c:tortilla",
+    "#c:foods/cooked_pork",
+    "minecraft:apple",
+    "#c:foods/leafy_green"
+  ],
+  "result": {
+    "id": "culturaldelights:pork_wrap",
+    "count": 1
+  }
+}
