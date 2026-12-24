@@ -89,7 +89,9 @@ Also included:
   Items.
 - **Loot.** Lychee, which Fruitful Fun needs, kept every mod's additions to vanilla loot from loading: straw from
   grass, ham from pigs, tentacles from squid and so on. They work again.
-- **Signs.** Placing Fruitful Fun's citrus and redlove signs on a wall or hanging them no longer fails.
+- **Signs.** Placing Fruitful Fun's citrus and redlove signs on a wall or hanging them no longer fails, and they
+  aren't pink and black any more.
+- **Missing textures.** Fruitful Fun's peace candle and the tray under Ocean's Delight's guardian soup have one now.
 - **Towns and Towers.** Keeps villages in Biomes O' Plenty's subtropics and tundra, which it would otherwise
   remove.
 - **Homeostatic Seasons.** Snow doesn't cover crops or wild crops. The setup script also stops winter from freezing

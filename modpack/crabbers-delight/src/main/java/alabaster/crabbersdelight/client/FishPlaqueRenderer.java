@@ -45,7 +45,7 @@ class FishPlaqueRenderer implements BlockEntityRenderer<FishPlaqueBlockEntity, F
 			ModEntities.CRAB, new Placement(-90.0F, 180.0F, -90.0F, -0.125F, -0.125F, -0.125F));
 
 	private record Placement(float yaw, float roll, float pitch, float up, float right, float forward) {
-		private static final Placement DEFAULT = new Placement(0.0F, 0.0F, 0.0F, 0.0F, 0.0F, 0.0F);
+		private static final Placement DEFAULT = new Placement(0.0F, 0.0F, 0.0F, 0.1F, 0.0F, 0.0F);
 	}
 
 	private record CachedFish(int version, @Nullable Entity entity) {
@@ -65,7 +65,7 @@ class FishPlaqueRenderer implements BlockEntityRenderer<FishPlaqueBlockEntity, F
 	FishPlaqueRenderer(BlockEntityRendererProvider.Context context) {
 		entityRenderer = context.entityRenderer();
 		axolotlHead = context.bakeLayer(ModelLayers.AXOLOTL).getChild("body").getChild("head");
-		babyAxolotlHead = context.bakeLayer(ModelLayers.AXOLOTL_BABY).getChild("body").getChild("head");
+		babyAxolotlHead = context.bakeLayer(ModelLayers.AXOLOTL_BABY).getChild("root").getChild("body").getChild("head");
 		babyAxolotlHead.z = axolotlHead.z;
 	}
 
@@ -103,6 +103,10 @@ class FishPlaqueRenderer implements BlockEntityRenderer<FishPlaqueBlockEntity, F
 			return null;
 		}
 		Entity fish = plaque.getEntityType().create(plaque.getLevel(), EntitySpawnReason.LOAD);
+		if (fish != null) {
+			// Renderers ask for it; the same one as for the entity in a spawner.
+			fish.setId(-1);
+		}
 		if (fish instanceof Bucketable bucketable) {
 			bucketable.loadFromBucketTag(plaque.getEntityData());
 		} else if (fish != null && !plaque.getEntityData().isEmpty()) {

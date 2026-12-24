@@ -118,7 +118,7 @@ final class ReiBehaviour implements ScreenBehaviour {
 		float amount = ReiActions.scrollDown.on(controller).continuous().getContinuous()
 			- ReiActions.scrollUp.on(controller).continuous().getContinuous();
 		int step = stick.step(amount, System.currentTimeMillis());
-		if (step == 0 || stick.isRepeating() && ReiView.isOverList() && wouldWrap(step)) {
+		if (step == 0 || stick.isRepeating() && wouldWrap(step)) {
 			return;
 		}
 		if (screen instanceof DefaultDisplayViewingScreen && !ReiView.isOverList()) {
@@ -137,7 +137,8 @@ final class ReiBehaviour implements ScreenBehaviour {
 
 	/** Holding the stick stops at the first and last page instead of starting over. */
 	private static boolean wouldWrap(int step) {
-		if (!(ScreenOverlayImpl.getEntryListWidget() instanceof PaginatedEntryListWidget list)) {
+		if (!(ScreenOverlayImpl.getEntryListWidget() instanceof PaginatedEntryListWidget list)
+			|| !ReiView.isShown() || !ScreenOverlayImpl.getInstance().isInside(ReiView.cursor())) {
 			return false;
 		}
 		int page = list.getPage() + step;
