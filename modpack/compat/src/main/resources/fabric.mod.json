@@ -12,6 +12,7 @@
   "environment": "*",
   "entrypoints": {
     "main": ["io.github.isaluki.splitty.packcompat.PackCompat"],
+    "client": ["io.github.isaluki.splitty.packcompat.plates.PlateClient"],
     "rei_common": ["io.github.isaluki.splitty.packcompat.rei.PackReiCommonPlugin"],
     "rei_client": ["io.github.isaluki.splitty.packcompat.rei.PackReiClientPlugin"],
     "controlify": ["io.github.isaluki.splitty.packcompat.controller.ReiControllerSupport"]
@@ -23,7 +24,8 @@
     "java": ">=25",
     "fabric-api": "*",
     "farmersdelight": "*",
-    "biomesoplenty": "*"
+    "biomesoplenty": "*",
+    "displaydelight": "*"
   },
   "suggests": {
     "delightful": "*",
