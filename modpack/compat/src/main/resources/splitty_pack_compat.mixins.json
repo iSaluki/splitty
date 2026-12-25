@@ -2,8 +2,9 @@
   "required": true,
   "package": "io.github.isaluki.splitty.packcompat.mixin",
   "compatibilityLevel": "JAVA_25",
-  "mixins": ["KegFermentingRecipeMixin", "LootUtilMixin", "LycheeResourceManagerAccessor", "PackRepositoryMixin"],
-  "client": ["SplashManagerMixin"],
+  "mixins": ["KegFermentingRecipeMixin", "LootUtilMixin", "LycheeResourceManagerAccessor", "PackRepositoryMixin",
+    "PlateFoodMixin", "PlateItemMixin", "PlatePropertiesMixin", "PlateShapeMixin"],
+  "client": ["PlatePickMixin", "SplashManagerMixin"],
   "injectors": {
     "defaultRequire": 1
   }

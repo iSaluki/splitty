@@ -93,6 +93,9 @@ Also included:
 - **Missing textures.** Fruitful Fun's peace candle and the tray under Ocean's Delight's guardian soup have one now.
 - **Towns and Towers.** Keeps villages in Biomes O' Plenty's subtropics and tundra, which it would otherwise
   remove.
+- **Plates.** Display Delight's plates and food rest on slabs, chests, other plates and anything else that isn't a full
+  block high, instead of floating above it on a wooden frame. Clicking the upper half of a fence, wall or other thin
+  block puts them on top of it.
 - **Grapes.** Red and green grapes grow on trellises over any block, not just farmland.
 - **Item list and recipes with a controller.** Roughly Enough Items turned a page every frame while Player 2 held
   the right stick, and its recipe screen ignored the controller. Now each push turns one page and holding it
