@@ -14,8 +14,6 @@ unzip -o ~/Downloads/splitty-modpack.zip -d ~ && ~/splitty-modpack/scripts/setup
 Start **Splitty Modpack** from the app menu. The script creates its own two instances (`SplittyPack-P1` and
 `SplittyPack-P2`), so existing Splitty instances and worlds are left alone.
 
-- `--seasons` also installs Homeostatic Seasons: biome colours and weather follow a 36-day year. Crops grow all
-  year. Deserts, savannas, jungles and swamps stay green.
 - `--shaders` also installs Iris. No shader pack is included and shaders start off.
 - `--memory MB` sets the memory per game (default 6144).
 
@@ -30,7 +28,8 @@ Close Prism and both games, then run this. Worlds, settings and mods you added y
 curl -fL -o ~/Downloads/splitty-modpack.zip https://github.com/iSaluki/splitty/releases/latest/download/splitty-modpack.zip && unzip -qo ~/Downloads/splitty-modpack.zip -d ~ && ~/splitty-modpack/scripts/setup-fedora.sh --modpack --skip-system
 ```
 
-If you use `--seasons` or `--shaders`, add them here too. Leaving one out removes its mod.
+If you use `--shaders`, add it here too. Leaving it out removes Iris. Seasons are no longer part of the pack, so
+updating removes Homeostatic Seasons if you had it.
 
 From a clone, run `./gradlew build` (JDK 25) first, then `scripts/setup-fedora.sh --modpack`.
 
@@ -94,8 +93,7 @@ Also included:
 - **Missing textures.** Fruitful Fun's peace candle and the tray under Ocean's Delight's guardian soup have one now.
 - **Towns and Towers.** Keeps villages in Biomes O' Plenty's subtropics and tundra, which it would otherwise
   remove.
-- **Homeostatic Seasons.** Snow doesn't cover crops or wild crops. The setup script also stops winter from freezing
-  open water, which would dry out farms.
+- **Grapes.** Red and green grapes grow on trellises over any block, not just farmland.
 - **Item list and recipes with a controller.** Roughly Enough Items turned a page every frame while Player 2 held
   the right stick, and its recipe screen ignored the controller. Now each push turns one page and holding it
   repeats at a steady rate. The buttons, which can be changed in Controlify's settings:
