@@ -20,7 +20,6 @@
 #
 # Usage: scripts/setup-fedora.sh [options]
 #   --modpack          Install the farming and food modpack (see modpack/README.md)
-#   --seasons          With --modpack: also add Homeostatic Seasons
 #   --shaders          With --modpack: also add Iris (no shader pack, shaders stay off)
 #   --splitty-jar PATH Use this Splitty jar
 #   --p2-name NAME     Player 2's offline name (default: Player2)
@@ -44,7 +43,6 @@ P2_NAME="Player2"
 MEMORY_MB=""
 MODPACK=0
 SHADERS=0
-SEASONS=0
 LAYOUT="top_bottom"
 SKIP_SYSTEM=0
 ASSUME_YES=0
@@ -69,7 +67,7 @@ while [ $# -gt 0 ]; do
 		--modpack) MODPACK=1; shift ;;
 		--extras) shift ;; # Part of the modpack since 1.1.4; still accepted.
 		--shaders) SHADERS=1; shift ;;
-		--seasons) SEASONS=1; shift ;;
+		--seasons) shift ;; # Removed from the modpack in 1.1.8; still accepted.
 		--splitty-jar) SPLITTY_JAR="${2:?--splitty-jar needs a value}"; shift 2 ;;
 		--p2-name) P2_NAME="${2:?--p2-name needs a value}"; shift 2 ;;
 		--memory) MEMORY_MB="${2:?--memory needs a value}"; shift 2 ;;
@@ -87,8 +85,8 @@ if [ "$MODPACK" -eq 1 ]; then
 	LAUNCHER_ID="splitty-pack"
 	LAUNCHER_NAME="Splitty Modpack"
 	: "${MEMORY_MB:=6144}"
-elif [ "$SHADERS" -eq 1 ] || [ "$SEASONS" -eq 1 ]; then
-	die "--shaders and --seasons need --modpack"
+elif [ "$SHADERS" -eq 1 ]; then
+	die "--shaders needs --modpack"
 fi
 : "${MEMORY_MB:=4096}"
 
@@ -210,7 +208,7 @@ bold "Creating Prism instances"
 PRISM_DATA="$HOME/.var/app/$APP_ID/data/PrismLauncher"
 mkdir -p "$PRISM_DATA"
 
-export MODPACK SHADERS SEASONS ROOT_DIR TMP_DIR
+export MODPACK SHADERS ROOT_DIR TMP_DIR
 export PRISM_DATA MC_VERSION SPLITTY_REPO P1_ID P2_ID MEMORY_MB LAYOUT SPLITTY_JAR
 python3 -I - << 'PYTHON'
 import concurrent.futures, glob, hashlib, json, os, re, shutil, sys, urllib.error, urllib.parse, urllib.request, zipfile
@@ -410,8 +408,6 @@ def modpack_mods():
     groups = {"core"}
     if os.environ["SHADERS"] == "1":
         groups.add("shaders")
-    if os.environ["SEASONS"] == "1":
-        groups.add("seasons")
     wanted = [m for m in lock["modrinth"] if m["group"] in groups | {"player2"}]
     local = [bundled_file(p) for p in lock["bundled"] if p != "splitty"] + [splitty]
     local += [curseforge_file(m) for m in lock["curseforge"]]
@@ -431,8 +427,6 @@ def modpack_mods():
 PACK_DEFAULTS = {
     # Farmer's Delight already lists food effects; without this every meal shows them twice.
     "config/fruitfulfun-client.yaml": "food:\n  statusEffectTooltip: false\n",
-    # Only read with --seasons. Uncovered farm water would freeze every winter and dry out the crops.
-    "config/homeostaticseasons-common.toml": "[weather]\n\ticeFeature = false\n",
     # Without this file it posts a setup reminder in chat every time a world opens.
     "config/enhancedcelestials2core/translations.json": '{"Translation_Mode": "DISABLED", '
         '"Prompt_Language_When_Translation_Incomplete": false, "override_existing_translations": false}\n',

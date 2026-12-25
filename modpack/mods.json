@@ -402,14 +402,6 @@
       "sha512": "b696b722e88d545f84a92547ea7c34988522cc8b4f185c1ca11f2f4ca534e7a0c6622bb114a921d107f3bde8e4f4c480fb7dbc79e5e1a84b57f3c2ca5254f60c"
     },
     {
-      "project": "homeostatic-seasons",
-      "name": "Homeostatic Seasons",
-      "group": "seasons",
-      "file": "homeostaticseasons-26.3-fabric-1.2.1.0.jar",
-      "url": "https://cdn.modrinth.com/data/j3xSC4PA/versions/OgQF7TzU/homeostaticseasons-26.3-fabric-1.2.1.0.jar",
-      "sha512": "1cf62ee31c5611070fb5fad7e20389727311ecff8797b2101dfcd5480350340a37ce0d2510efe96111fb52bea1130e29caffe88a03235b60bb01d9d89bd08338"
-    },
-    {
       "project": "iris",
       "name": "Iris Shaders",
       "group": "shaders",
